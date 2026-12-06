@@ -1,0 +1,75 @@
+# v1.00 — Captain America: Super Soldier (USA, Europe) retail CRT (setjmp/longjmp),
+# C++ EH handlers, shared tail-call helper boundaries, and exact switch table overrides.
+#
+# CRT:
+# - 0x8267E020 = setjmp (716 B; checks _setjmp_hook, saves f14-f31, r14-r31, v14-v31, cr, lr to [r3]; 4 direct callers)
+# - 0x8267DD00 = longjmp (788 B; checks [r3+312], restores callee-saved state from [r7]; 17 direct callers)
+#
+# EH:
+# - 54 SEH handler-bearing .pdata records use __imp____C_specific_handler (0x828666CC, xboxkrnl ordinal 421),
+#   recognized natively by ReXGlue phase_scan.cpp.
+# - 4 C++ EH (0x19930522) .pdata records use handler thunk 0x828370D8.
+# - 1 CRT guard handler record (0x8283889C, data=0) uses handler 0x828388C0 (same pattern as 0day 0x821901BC/0x821901E0).
+setjmp_address = 0x8267E020
+longjmp_address = 0x8267DD00
+
+[analysis]
+exception_handler_funcs = [0x828370D8, 0x828388C0]
+
+[functions]
+# Shared 120-byte tail-call helpers (no .pdata, called only via `b`, never `bl` or data pointer).
+# Without these entries, sub_82216D18 / sub_82226660 absorb them as local labels and leave
+# sub_82216778, sub_8221C318, sub_82226968, and sub_82226E30 pending with unresolved jumps.
+"0x82216DA0" = { size = 120 }
+"0x82226688" = { size = 120 }
+
+# Adjacent non-.pdata pair where sub_8230B950 ends with tail branch `b 0x8230B9B0` directly
+# into the next function. Pinning exact sizes gives sub_8230B950 a clean CallTarget to sub_8230B9B0
+# instead of both absorbing loc_8230B9B0 and emitting REXCPU_FATAL("Unresolved call").
+"0x8230B950" = { size = 96 }
+"0x8230B9B0" = { size = 412 }
+
+# 1. sub_823EAB28 (bctr at 0x823EAB80): mr r31,r4; cmplwi cr6,r4,18; bgt cr6,0x823eafe4.
+# Auto-detector could not link r4 compare to r31 index and read 1 trailing zero halfword
+# after the 19-entry u16 table at 0x82005998 (emitting 20 cases instead of 19).
+[[switch_tables]]
+address = 0x823EAB80
+register = 31
+labels = [
+  0x823EAB84, 0x823EABA4, 0x823EABD0, 0x823EABE8,
+  0x823EAC4C, 0x823EAC7C, 0x823EACB8, 0x823EAD58,
+  0x823EADDC, 0x823EAE3C, 0x823EAE9C, 0x823EAED0,
+  0x823EAF14, 0x823EAF40, 0x823EAF68, 0x823EAF90,
+  0x823EAFC4, 0x823EAD48, 0x823EAD58,
+]
+
+# 2. sub_82424F30 (bctr at 0x8242543C): bounded earlier at 0x824253B4 by cmplwi cr6,r9,14; bgt cr6,0x82425478.
+# The 15-entry u16 table at 0x82019170..0x8201918E is followed by 2-byte zero padding and the
+# adjacent byte table at 0x82019190; auto-detector over-read 2 extra entries (17 instead of 15).
+[[switch_tables]]
+address = 0x8242543C
+register = 9
+labels = [
+  0x82425480, 0x82425488, 0x82425490, 0x82425498,
+  0x824254A0, 0x824254A8, 0x824254B0, 0x824254B8,
+  0x824254C0, 0x824254C8, 0x824254D0, 0x824254DC,
+  0x824254E4, 0x824254EC, 0x824254F4,
+]
+
+# 3. sub_827403E0 (bctr at 0x82740CA0): cmplwi cr6,r11,34; ble cr6,0x82740c7c; b 0x827491ac.
+# Auto-detector missed the ble+b bound and over-read 15 halfwords past the 35-entry u16 table
+# at 0x820B2A50..0x820B2A96 across padding and an adjacent table (emitting 50 cases instead of 35).
+[[switch_tables]]
+address = 0x82740CA0
+register = 11
+labels = [
+  0x82740CA4, 0x82740CC4, 0x82740D6C, 0x82740D6C,
+  0x82740CA4, 0x82740CA4, 0x82740CFC, 0x82740CA4,
+  0x82740D38, 0x82740D38, 0x82740D38, 0x82740D38,
+  0x82740D38, 0x82740D38, 0x82740D38, 0x82740D38,
+  0x82740D38, 0x82740D38, 0x82740D38, 0x82740D38,
+  0x82740D38, 0x82740D38, 0x82740D38, 0x82740D38,
+  0x82740D38, 0x82740D38, 0x82740D88, 0x82740D88,
+  0x82740D14, 0x82740CB4, 0x8274100C, 0x82741084,
+  0x82740DAC, 0x82740DAC, 0x827491A0,
+]

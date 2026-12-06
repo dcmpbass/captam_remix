@@ -1,0 +1,15 @@
+# v1.01 -- Portable staged manifest; paths resolve relative to this file.
+# v1.03 — Captain America: Super Soldier (USA, Europe) retail XEX, title 53450858, media 74041439, version 0.0.0.2.
+# Audited board starts + CRT (setjmp/longjmp) + C++ EH handlers + shared tail-call helpers + exact switch overrides.
+# Pointed game_root and entrypoint.file_path at the extracted retail disc (../game).
+
+[project]
+name = "capam"
+sdk_version = "0.13.0"
+game_root = "../game"
+hook_sources = ["src"]
+
+[entrypoint]
+file_path = "../game/default.xex"
+out_directory_path = "generated/default"
+includes = ["capam_board_entries.toml", "capam_config.toml"]

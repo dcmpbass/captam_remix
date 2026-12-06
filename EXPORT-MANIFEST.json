@@ -1,0 +1,214 @@
+{
+  "files": [
+    {
+      "bytes": 1791,
+      "mode": "0644",
+      "path": "LICENSE",
+      "sha256": "cb29515f05923fa14ead98dde88df1570fe0d91372829bd01f0c4d19361ef51c"
+    },
+    {
+      "bytes": 378,
+      "mode": "0644",
+      "path": "NOTICE",
+      "sha256": "ad037737252cf8028f9075fcc9159ba38297002a11cce1a6e7d5b61c16945fd9"
+    },
+    {
+      "bytes": 1591,
+      "mode": "0644",
+      "path": "README.md",
+      "sha256": "f45310b09d2f0e31d531866352ced299e5fd3681a3b2086bdedc52b55d609cf3"
+    },
+    {
+      "bytes": 290,
+      "mode": "0755",
+      "path": "captam_remix/installer/install_v1_09.sh",
+      "sha256": "15f211195db1b1cd59766647d998e043081a749e8dbc76134eec02e6dd2e7178"
+    },
+    {
+      "bytes": 545,
+      "mode": "0644",
+      "path": "captam_remix/installer/override-sha256-v1.01.txt",
+      "sha256": "7f780b535880a06be0d1094e7035522eedd85ab553a6a38f57221cdbca8aa585"
+    },
+    {
+      "bytes": 258,
+      "mode": "0644",
+      "path": "captam_remix/installer/supported-disc-v1.00.json",
+      "sha256": "38b2045182faa40f69b4542d0340cb544def44972b5866aa5b29e89418278293"
+    },
+    {
+      "bytes": 1021,
+      "mode": "0644",
+      "path": "captam_remix/source-template-v1.04/recomp/CMakeLists.txt",
+      "sha256": "d2969e1996c756b2d5bbab785f354d0a4b8b5ea002ffb60c6ff279d1e3198cfc"
+    },
+    {
+      "bytes": 158572,
+      "mode": "0644",
+      "path": "captam_remix/source-template-v1.04/recomp/capam_board_entries.toml",
+      "sha256": "b0345409fa764a6187dc21dcdfaf777756268721384dbf2e1ecdb76d030d73d1"
+    },
+    {
+      "bytes": 3498,
+      "mode": "0644",
+      "path": "captam_remix/source-template-v1.04/recomp/capam_config.toml",
+      "sha256": "b3fd2f0f56b0fb6485ca0fcd85998bb4c220c17066b831d2adbd6185568b977c"
+    },
+    {
+      "bytes": 638,
+      "mode": "0644",
+      "path": "captam_remix/source-template-v1.04/recomp/capam_manifest.toml",
+      "sha256": "192e00fdbb75a837221681666e9cd3651af758d75f5026c7538dd542cc588c80"
+    },
+    {
+      "bytes": 804,
+      "mode": "0644",
+      "path": "captam_remix/source-template-v1.04/recomp/src/main.cpp",
+      "sha256": "90ab7e5c0000b998df136b794a4e9a4981dd9defc71bf560e4be21bed231e97a"
+    },
+    {
+      "bytes": 5585,
+      "mode": "0644",
+      "path": "captam_remix/source-template-v1.04/recomp/src/shutdown_guard.cpp",
+      "sha256": "a2990da94bb57e6235e72c09b6999d8fcd784d09d1af4303b98fdde475633526"
+    },
+    {
+      "bytes": 335,
+      "mode": "0644",
+      "path": "captam_remix/source-template-v1.04/recomp/src/shutdown_guard.h",
+      "sha256": "4651fa07e8bef13ec7446a4ec2fb9a2ab44cfe40445bd60c16bb4449c07d10d2"
+    },
+    {
+      "bytes": 4102,
+      "mode": "0644",
+      "path": "cmake/toolchain-jammy-x86-64-v2_v1_03.cmake",
+      "sha256": "298bfd5c59b9312df6830e2b0a270c14bd2e4e6ec53f764a87adaa64014adc62"
+    },
+    {
+      "bytes": 2315,
+      "mode": "0644",
+      "path": "common/BUILD-JAMMY-v1.05.md",
+      "sha256": "4a3bdcd8529d7215dd45a3cc7bbce1e89456043fc88e7df13befea744a3fc91d"
+    },
+    {
+      "bytes": 50184,
+      "mode": "0644",
+      "path": "common/LLVM-RUNTIMES-LICENSE-v1.00.txt",
+      "sha256": "fe5cb7d8100fc40b5a8d9200af4f9d188ac239ca9157e8e0444bb4f781399282"
+    },
+    {
+      "bytes": 713,
+      "mode": "0644",
+      "path": "common/SUPPORTED-DISCS-v1.02.json",
+      "sha256": "a0280d6041971ab35c7596e511e0ce5b00e1bcf05a71f150e9b32a60a77b3b7f"
+    },
+    {
+      "bytes": 332947,
+      "mode": "0644",
+      "path": "common/THIRD-PARTY-NOTICES-v1.05.md",
+      "sha256": "27f23a5df70a4c87110a6badeb80880a0632656c5c2c7e55a9ad79ee2030145e"
+    },
+    {
+      "bytes": 8268,
+      "mode": "0755",
+      "path": "common/bootstrap_sdk_v1_08.sh",
+      "sha256": "c8675c20bac8a7789d6fdd57e1b520d320231765ca0cf8cfa9ead3bc207d4ab9"
+    },
+    {
+      "bytes": 9963,
+      "mode": "0755",
+      "path": "common/extract_owned_disc_v1_02.py",
+      "sha256": "c1e3fdb88638726d32b353748fb967fc2da5c68eeb00367c4fae617c38dadb57"
+    },
+    {
+      "bytes": 1609,
+      "mode": "0644",
+      "path": "common/ffmpeg-lgpl-v1.00/source-manifest-v1.02.json",
+      "sha256": "7634ef018112424773cf407b6cb6088f6c0dd5f9eded701cc1752d5164ebcdf6"
+    },
+    {
+      "bytes": 7990,
+      "mode": "0755",
+      "path": "common/install_owned_disc_v1_09.sh",
+      "sha256": "6e63ce4e31fee1754a81f80c47969764e7254a7e5ef718992631d2cadd0f978c"
+    },
+    {
+      "bytes": 26430,
+      "mode": "0644",
+      "path": "common/libmspack-lgpl-v1.00/COPYING.LIB-v1.00.txt",
+      "sha256": "a190dc9c8043755d90f8b0a75fa66b9e42d4af4c980bf5ddc633f0124db3cee7"
+    },
+    {
+      "bytes": 1193,
+      "mode": "0644",
+      "path": "common/libmspack-lgpl-v1.00/source-manifest-v1.01.json",
+      "sha256": "94fae1951dace12c4c1272d7029873aa4312c2aef7e8e7cdfd39bdf472b76ddf"
+    },
+    {
+      "bytes": 363,
+      "mode": "0644",
+      "path": "common/runtime-files-v1.00.txt",
+      "sha256": "fd5c8b8d4e04f0014a84bc63d3aab666e85eb52f908b5a3345b25b011620187f"
+    },
+    {
+      "bytes": 7555,
+      "mode": "0644",
+      "path": "common/sdk-source-manifest-v1.02.json",
+      "sha256": "4a3dd82f5a54a242a068c57c18d207629569b17e32540ef3736b0a30c2a49444"
+    },
+    {
+      "bytes": 1291,
+      "mode": "0644",
+      "path": "override-publish-v1.02/captam/PROVENANCE",
+      "sha256": "37fe16d9e9f0655cff4f9e4821e1847614fd8eec1a343a2ab758c1e31e4789b2"
+    },
+    {
+      "bytes": 1525990,
+      "mode": "0644",
+      "path": "override-publish-v1.02/captam/capam_overrides_float_v1_03.cpp",
+      "sha256": "83ab1db9d9f2e89d9c062fb23d00118ecd11414c1be8eaec4b64d59df2d25505"
+    },
+    {
+      "bytes": 1423276,
+      "mode": "0644",
+      "path": "override-publish-v1.02/captam/capam_overrides_float_v1_03.json",
+      "sha256": "383eb3123b8b81aba253a31211ae7ddd3b75bb868ca72d032eaf451ec9cc3134"
+    },
+    {
+      "bytes": 14441059,
+      "mode": "0644",
+      "path": "override-publish-v1.02/captam/capam_overrides_v1_06.cpp",
+      "sha256": "9502e926b66773d3a60c114aa13379aed1d8c19ae1440f7d9f97589f089054b7"
+    },
+    {
+      "bytes": 13100160,
+      "mode": "0644",
+      "path": "override-publish-v1.02/captam/capam_overrides_v1_06.json",
+      "sha256": "57045f99490b019c1e63c2906d96b7cf5fd9bca8a0cfaf882a7ad4d906031785"
+    },
+    {
+      "bytes": 1777,
+      "mode": "0644",
+      "path": "override-publish-v1.02/captam/manifest-v1.02.json",
+      "sha256": "7deb4ab618dd6e17d5383f9468595e5db16c06334bdd3d40fbe2937f8eb74566"
+    },
+    {
+      "bytes": 545,
+      "mode": "0644",
+      "path": "override-publish-v1.02/captam/override-sha256-v1.02.txt",
+      "sha256": "7f780b535880a06be0d1094e7035522eedd85ab553a6a38f57221cdbca8aa585"
+    }
+  ],
+  "rewrites": [],
+  "scan": {
+    "binary_files": 0,
+    "exact_line_allows": [],
+    "exception_lines": 0,
+    "status": "clean",
+    "text_files": 33
+  },
+  "source_commit_time": 1796428802,
+  "source_head": "96067d7eeaaca85a59a16cbc53513043a5c25e8a",
+  "toml_sha256": "ac281273745083d8775132bc1bb991bd287be3535a8616aa63c0d2df12c8a66e",
+  "tool_version": "v1.04"
+}

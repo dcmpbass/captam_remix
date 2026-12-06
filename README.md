@@ -1,17 +1,36 @@
-# Captain America: Super Soldier
+# Captain America: Super Soldier Remix
 
-Xbox 360 (USA).
+Build a local Linux x86-64 port from your owned retail base disc. The target
+is Ubuntu 22.04 Jammy (glibc 2.35) on x86-64-v2.
 
-The matching compiler is XDK 16.00.11886.
+## Bring your own disc
 
-Bring your own disc. This repo contains no game data.
+Use the image SHA-256 and edition in
+[SUPPORTED-DISCS](common/SUPPORTED-DISCS-v1.02.json). The installer also checks
+the root XEX against the [title descriptor](captam_remix/installer/supported-disc-v1.00.json).
+Use `--disc-dir DIR` for an extracted disc. Remove any title updates or
+patches from the input. With `--iso`, keep the image in a directory free
+of update sidecars. The installer refuses a mismatched base executable.
 
-Maintained by dcmpbass.
+## Build and install
 
-## Progress
+Build the full v1.06 ReXGlue development SDK using the matching
+[Jammy recipe](common/BUILD-JAMMY-v1.05.md) and its corresponding-source
+build materials. Use Clang 21, LLD 20.1.8, CMake, Ninja and Python 3.
+Use the same sysroot and LLVM runtimes. The installer defaults to the
+[Jammy title toolchain](cmake/toolchain-jammy-x86-64-v2_v1_03.cmake).
+Set `CXX` to a Clang 21 executable name or path to override `clang++-21`.
 
-Matching progress is 45.58% bytes · 20,973/31,530 functions as of December 3, 2026. A native recompilation is planned.
+```bash
+bash captam_remix/installer/install_v1_09.sh --iso ./owned.iso --verify-only
+bash captam_remix/installer/install_v1_09.sh --iso ./owned.iso \
+  --sdk ./sdk-release-jammy-v1.06 --overrides-dir ./override-publish-v1.02/captam \
+  --output ./local-install
+./local-install/launch.sh
+```
 
-## Contributing
+## Legal and credits
 
-Open an issue for the compatible [decomp.wtf](https://decomp.wtf)/decompdecomp fork revision, target setup, and an available function. Use that fork and the project's compiler recipe to claim the function, compile it and compare its bytes against your local copy. Include the function address, compiler recipe and match result in your report.
+The game is generated and compiled locally from the owned disc. See
+[LICENSE](LICENSE) and [NOTICE](NOTICE) for permissions and credits.
+This independent project is unaffiliated with the original rights holders.
