@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# v1.09 — Regenerate captam_remix locally.
+# v1.10 — Regenerate captam_remix locally.
 set -euo pipefail
 here=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
-exec bash "$here/../../common/install_owned_disc_v1_09.sh" capam captam_remix "$here" \
+exec bash "$here/../../common/install_owned_disc_v1_10.sh" capam captam_remix "$here" \
     capam_overrides_v1_06 capam_overrides_float_v1_03 "$@"

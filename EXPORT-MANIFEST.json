@@ -1,6 +1,12 @@
 {
   "files": [
     {
+      "bytes": 139,
+      "mode": "0644",
+      "path": "CHANGELOG.md",
+      "sha256": "fb38f6098e886c1437ef7263b0713f4e89490d80946754e8edc2cd70cc720fbc"
+    },
+    {
       "bytes": 1791,
       "mode": "0644",
       "path": "LICENSE",
@@ -13,22 +19,34 @@
       "sha256": "ad037737252cf8028f9075fcc9159ba38297002a11cce1a6e7d5b61c16945fd9"
     },
     {
-      "bytes": 1591,
+      "bytes": 2422,
       "mode": "0644",
       "path": "README.md",
-      "sha256": "f45310b09d2f0e31d531866352ced299e5fd3681a3b2086bdedc52b55d609cf3"
+      "sha256": "0870d432edd6f3ded028fddf2145f2e862aa43532e9bd020c394d68a96794b67"
     },
     {
       "bytes": 290,
       "mode": "0755",
-      "path": "captam_remix/installer/install_v1_09.sh",
-      "sha256": "15f211195db1b1cd59766647d998e043081a749e8dbc76134eec02e6dd2e7178"
+      "path": "captam_remix/installer/install_v1_10.sh",
+      "sha256": "dd3fc28abbb73c148b8e45970cf14c547bc2bbcaab9be450fa3c12246adb270a"
     },
     {
       "bytes": 545,
       "mode": "0644",
       "path": "captam_remix/installer/override-sha256-v1.01.txt",
       "sha256": "7f780b535880a06be0d1094e7035522eedd85ab553a6a38f57221cdbca8aa585"
+    },
+    {
+      "bytes": 229,
+      "mode": "0644",
+      "path": "captam_remix/installer/presets/capam-performance-v1.00.toml",
+      "sha256": "09f55cca7122557986b387fb3370d1f7244f826f80422de564f07b5d524fc61a"
+    },
+    {
+      "bytes": 225,
+      "mode": "0644",
+      "path": "captam_remix/installer/presets/capam-quality-v1.00.toml",
+      "sha256": "38e3d3080ceaecdc4af90f34419b0e8876ddd1cb298e7fd2ac0db7f3efa5e390"
     },
     {
       "bytes": 258,
@@ -127,10 +145,16 @@
       "sha256": "7634ef018112424773cf407b6cb6088f6c0dd5f9eded701cc1752d5164ebcdf6"
     },
     {
-      "bytes": 7990,
+      "bytes": 7663,
       "mode": "0755",
-      "path": "common/install_owned_disc_v1_09.sh",
-      "sha256": "6e63ce4e31fee1754a81f80c47969764e7254a7e5ef718992631d2cadd0f978c"
+      "path": "common/install_owned_disc_v1_10.sh",
+      "sha256": "0ec584671d86953cad468432917506e91134c510de5533bb3092d2fe07c1b996"
+    },
+    {
+      "bytes": 1239,
+      "mode": "0755",
+      "path": "common/launch_v1_01.sh",
+      "sha256": "2662f7a71b46d51a78b93e5e460f99298030601ff7835b5cdda9665a03f633aa"
     },
     {
       "bytes": 26430,
@@ -205,10 +229,10 @@
     "exact_line_allows": [],
     "exception_lines": 0,
     "status": "clean",
-    "text_files": 33
+    "text_files": 37
   },
-  "source_commit_time": 1796428802,
-  "source_head": "96067d7eeaaca85a59a16cbc53513043a5c25e8a",
-  "toml_sha256": "ac281273745083d8775132bc1bb991bd287be3535a8616aa63c0d2df12c8a66e",
-  "tool_version": "v1.04"
+  "source_commit_time": 1796428803,
+  "source_head": "c769a1804db9515d2b956ba7b97348a3e5c77e73",
+  "toml_sha256": "4caca624aa4cfac33cdc0c39ddd009a379d21f20181d3d79357a46919bbb516d",
+  "tool_version": "v1.05"
 }
