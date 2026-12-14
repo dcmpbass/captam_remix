@@ -2,12 +2,24 @@
   "$schema": "https://recomp.fyi/schema/v1.json",
   "game": "Captain America: Super Soldier",
   "system": "Xbox 360",
-  "type": "decomp",
-  "status": "in-progress",
+  "type": [
+    "recomp",
+    "decomp"
+  ],
+  "status": "released",
   "project": "captam_remix",
-  "toolchain": "splat",
-  "original": {
-    "region": "USA"
-  },
-  "notes": "Matching progress is 45.58% bytes · 20,973/31,530 functions as of December 3, 2026. A native recompilation is planned."
+  "toolchain": "ReXGlue",
+  "targets": [
+    "Linux"
+  ],
+  "approach": "ReXGlue static recompilation, with part of the game's code replaced by decompiled C.",
+  "original": [
+    {
+      "region": "USA"
+    },
+    {
+      "region": "Europe"
+    }
+  ],
+  "notes": "Reaches in-game levels on Linux x86-64. Build from your own retail disc; v0.2.0 ships the runtime package."
 }

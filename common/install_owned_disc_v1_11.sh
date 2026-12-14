@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# v1.10 — Local regeneration from a title-specific, hash-pinned retail input.
+# v1.11 — Local regeneration from a title-specific, hash-pinned retail input.
 set -euo pipefail
 die() { printf '%s\n' "$*" >&2; exit 1; }
 resolve_tool() {
@@ -18,7 +18,7 @@ floating=$5
 shift 5
 case $title in
     kid) override_checksums=$installer/override-sha256-v1.04.txt ;;
-    capam) override_checksums=$installer/override-sha256-v1.01.txt ;;
+    capam) override_checksums=$installer/override-sha256-v1.02.txt ;;
     im2) override_checksums=$installer/override-sha256-v1.01.txt ;;
     *) die "Unknown title: $title" ;;
 esac
@@ -28,7 +28,7 @@ descriptor=$installer/supported-disc-v1.00.json
 usage() {
     local entrypoint
     case $title in
-        capam) entrypoint=install_v1_10.sh ;;
+        capam) entrypoint=install_v1_11.sh ;;
         im2) entrypoint=install_v1_11.sh ;;
         kid) entrypoint=install_v1_12.sh ;;
     esac

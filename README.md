@@ -22,9 +22,9 @@ Use the same sysroot and LLVM runtimes. The installer defaults to the
 Set `CXX` to a Clang 21 executable name or path to override `clang++-21`.
 
 ```bash
-bash captam_remix/installer/install_v1_10.sh --iso ./owned.iso --verify-only
-bash captam_remix/installer/install_v1_10.sh --iso ./owned.iso \
-  --sdk ./sdk-release-jammy-v1.06 --overrides-dir ./override-publish-v1.02/captam \
+bash captam_remix/installer/install_v1_11.sh --iso ./owned.iso --verify-only
+bash captam_remix/installer/install_v1_11.sh --iso ./owned.iso \
+  --sdk ./sdk-release-jammy-v1.06 --overrides-dir ./decomp \
   --output ./local-install
 ./local-install/launch.sh
 ```
@@ -54,4 +54,5 @@ launch with the `original` preset and your existing `--config_file` flag.
 
 The game is generated and compiled locally from the owned disc. See
 [LICENSE](LICENSE) and [NOTICE](NOTICE) for permissions and credits.
+See [decomp/LICENSE](decomp/LICENSE) for the override terms.
 This independent project is unaffiliated with the original rights holders.
