@@ -1,0 +1,47 @@
+{
+  "version": "v1.00",
+  "title": "captam_remix",
+  "purpose": "Optional Hor+ ultrawide hooks. Inactive unless the launcher sets CAPAM_WIDE; see the README.",
+  "unit_glob": "capam_recomp.*.cpp",
+  "header": "capwide_v1_00.h",
+  "include": "#include \"capwide_v1_00.h\"",
+  "placement": "prepend",
+  "executable": "capam",
+  "binary_marker": "capwide mode=",
+  "functions": {
+    "822B0840": {
+      "sha256_before": "080e5a3efdeb440c7d4b5c6c0044aa1c8c31cad8c1ed491cbf7aa29163ecdc37",
+      "sha256_after": "53774f3f5605022326388b97192c4e1fefe5f9781bd7858d8a461b291c761881",
+      "edits": [
+        [
+          "sub_822D3A58(ctx, base);",
+          "sub_822D3A58(ctx, base);\n    if (capwide::trace) capwide::log_text(\"movieopen\", ctx.r22.u32,\n        reinterpret_cast<const char*>(REX_RAW_ADDR(ctx.r31.u32)));"
+        ]
+      ]
+    },
+    "8230A900": {
+      "sha256_before": "3f625e01672e30e48feefc835be70b58019a43c48b62dfcc4e6ab48dad02bf37",
+      "sha256_after": "d82f23eb3c0f841872744c9307b6e22dc6ca4407f8ff2d2525f82c8420d8ea28",
+      "edits": [
+        [
+          "ctx.f30.f64 = ctx.f2.f64;",
+          "ctx.f30.f64 = ctx.f2.f64;\n    if (capwide::mode == 2 || capwide::trace) {\n      const unsigned lr = REX_STACK_LOAD_U32(ctx.r1.u32 + 120);\n      const double old = ctx.f31.f64, h = ctx.f30.f64;\n      const bool movie = lr == capwide::movie_lr;\n      const bool canvas = movie || lr == capwide::canvas2d_lr || lr == capwide::fe3d_ortho_lr;\n      const bool eligible = canvas && old > 0 && h > 0 && old / h > 1.7 && old / h < 1.85;\n      if (eligible && capwide::mode == 2 && capwide::ratio > 1)\n        ctx.f31.f64 = f32(old * capwide::ratio);\n      if (capwide::trace) capwide::log(movie ? \"movie:w,newW,h,eligible\" :\n          canvas ? \"canvas:w,newW,h,eligible\" : \"otherortho:w,newW,h,eligible\", lr, old, ctx.f31.f64, h, eligible);\n    }"
+        ]
+      ]
+    },
+    "8230A9A0": {
+      "sha256_before": "4972395d2d06ca3ad4391cd8a338af0c8acf8b5787547e7acafaa21c97671720",
+      "sha256_after": "fdd1c8dc25edeb14c52b508bf604d9a16de36643d5e25025d5f504916bc2ed7b",
+      "edits": [
+        [
+          "ctx.f31.f64 = ctx.f2.f64;",
+          "ctx.f31.f64 = ctx.f2.f64;\n    if (capwide::mode || capwide::trace) {\n      const unsigned lr = REX_STACK_LOAD_U32(ctx.r1.u32 + 136);\n      const double old = ctx.f31.f64;\n      const bool cam = capwide::camera_lr(lr), fe3d = lr == capwide::fe3d_persp_lr;\n      const bool eligible = capwide::bits(f32(old)) == capwide::aspect169 && (cam || fe3d);\n      if (eligible && capwide::ratio > 1 && (cam ? capwide::mode >= 1 : capwide::mode == 2))\n        ctx.f31.f64 = f32(old * capwide::ratio);\n      if (capwide::trace) capwide::log(cam ? \"projection:aspect,newAspect,fovY,eligible\" :\n          fe3d ? \"fe3d:aspect,newAspect,fovY,eligible\" : \"otherproj:aspect,newAspect,fovY,eligible\",\n          lr, old, ctx.f31.f64, ctx.f1.f64, eligible);\n    }"
+        ],
+        [
+          "REX_STORE_U32(ctx.r31.u32 + 56, temp.u32);",
+          "REX_STORE_U32(ctx.r31.u32 + 56, temp.u32);\n    if (capwide::trace) capwide::log(\"pmatrix:m00,m11,aspect,out\", REX_STACK_LOAD_U32(ctx.r1.u32 + 136),\n        capwide::as_float(REX_LOAD_U32(ctx.r31.u32 + 0)), capwide::as_float(REX_LOAD_U32(ctx.r31.u32 + 20)),\n        ctx.f31.f64, ctx.r31.u32);"
+        ]
+      ]
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
- "version": "capam_overrides_float_v1_05",
- "snapshot": "swapin/snap_v1_03/matched.jsonl",
- "functions": 1057,
+ "version": "capam_overrides_float_v1_08",
+ "snapshot": "swapin/snap_v1_04/matched.jsonl",
+ "functions": 1089,
  "addrs": [
   "821500B0",
   "82152490",
@@ -22,6 +22,7 @@
   "8215B560",
   "8215CE00",
   "8215F3D0",
+  "8215F8E0",
   "82160950",
   "82161160",
   "82161918",
@@ -33,6 +34,7 @@
   "82169A40",
   "8216A500",
   "8216B148",
+  "8216C170",
   "82170028",
   "821700C8",
   "82171E98",
@@ -47,9 +49,11 @@
   "8218A948",
   "8218A9D0",
   "8218AB10",
+  "8218BEE0",
   "8218C680",
   "8218EAC0",
   "8218F6C0",
+  "82190858",
   "821908B8",
   "821908C8",
   "82190940",
@@ -66,6 +70,7 @@
   "8219B0E0",
   "8219B100",
   "8219B318",
+  "8219B658",
   "8219C648",
   "8219CE28",
   "8219CF00",
@@ -76,6 +81,7 @@
   "8219E718",
   "8219EC00",
   "8219F2C0",
+  "8219F9D0",
   "821A0388",
   "821A0878",
   "821A0F78",
@@ -84,6 +90,9 @@
   "821A36B0",
   "821A36B8",
   "821A36C0",
+  "821A3F20",
+  "821A5070",
+  "821A5BB8",
   "821A6E78",
   "821A9690",
   "821A9F40",
@@ -193,6 +202,7 @@
   "821CED38",
   "821CEEF0",
   "821D0820",
+  "821D0C18",
   "821D10F8",
   "821D1808",
   "821D1DE0",
@@ -217,6 +227,7 @@
   "821DD050",
   "821DE6F0",
   "821DF728",
+  "821E4EB8",
   "821E5068",
   "821E53D8",
   "821E5438",
@@ -308,6 +319,7 @@
   "82278990",
   "82278A68",
   "82278B90",
+  "8227ECC0",
   "8227FED8",
   "8227FF10",
   "8227FF50",
@@ -384,6 +396,7 @@
   "82293A38",
   "8229AA30",
   "8229AB78",
+  "8229AC30",
   "8229D388",
   "8229E910",
   "8229EDA0",
@@ -412,8 +425,11 @@
   "822B4438",
   "822B4508",
   "822B5E30",
+  "822B8BC0",
+  "822BE9E8",
   "822C0CF8",
   "822C0D18",
+  "822C2098",
   "822C2178",
   "822C24B8",
   "822C4738",
@@ -421,6 +437,7 @@
   "822C7F68",
   "822C9748",
   "822C97F8",
+  "822C98A0",
   "822CED80",
   "822D6418",
   "822DA4D8",
@@ -434,7 +451,6 @@
   "822EC960",
   "822ECA30",
   "822ECDC8",
-  "822ECE28",
   "822EE6D8",
   "822F0460",
   "822F0480",
@@ -481,6 +497,7 @@
   "822FA980",
   "822FA998",
   "822FA9B0",
+  "822FAAA0",
   "822FAB68",
   "822FABC8",
   "822FAC30",
@@ -568,6 +585,7 @@
   "82316240",
   "82316290",
   "82316400",
+  "823164A0",
   "823164F0",
   "82316540",
   "82316930",
@@ -602,6 +620,7 @@
   "8233F068",
   "8233F240",
   "8233F4A0",
+  "8233F590",
   "82340870",
   "82340BD0",
   "82340C48",
@@ -629,6 +648,7 @@
   "82368EB8",
   "82368EE0",
   "82368F20",
+  "823693D0",
   "823696C0",
   "8236A0C8",
   "8236A128",
@@ -728,6 +748,7 @@
   "82398598",
   "82398AB8",
   "82398BD8",
+  "82398EB0",
   "82399900",
   "82399960",
   "82399978",
@@ -756,6 +777,7 @@
   "823B2DC0",
   "823B2EA8",
   "823B2EE0",
+  "823B33D8",
   "823BDBE8",
   "823CD328",
   "823CD4F0",
@@ -810,9 +832,11 @@
   "82556828",
   "82559F18",
   "82562238",
+  "82562A08",
   "82563938",
   "82569AC8",
   "8256A318",
+  "8256A4C0",
   "8256DD08",
   "8256DD48",
   "8256EFF8",
@@ -846,10 +870,12 @@
   "82598148",
   "82599108",
   "82599158",
+  "82599F98",
   "8259D358",
   "8259D500",
   "8259F5C8",
   "8259F728",
+  "8259FA00",
   "825A0B10",
   "825A0C80",
   "825A79D0",
@@ -900,7 +926,9 @@
   "825E5378",
   "825E5520",
   "825E5528",
+  "825E7398",
   "825E96A8",
+  "825EA768",
   "825EC150",
   "825EC1F8",
   "825ECFB0",
@@ -940,6 +968,7 @@
   "8262FEC8",
   "82630D40",
   "82631CE8",
+  "8263F2F0",
   "82647A18",
   "8264A590",
   "8264A5A0",
@@ -966,11 +995,14 @@
   "8265ACA8",
   "8265B8D8",
   "8265D4A0",
+  "8265D750",
   "8265DA08",
   "8265DA28",
   "8265F580",
+  "82669A30",
   "8266AAE0",
   "8266B800",
+  "8266B958",
   "8266BE90",
   "8266C478",
   "8266F9E0",
@@ -1061,12 +1093,12 @@
   "82854A38",
   "82861428"
  ],
- "address_list_sha256": "be434379cae0971dab70e51c8c3e02b0a0923118208b63806b53c4cf3aa6b7f4",
- "sha256": "83806517b2160290a6530388c4d04e6cb5009412fd4ca57ea677aaa7d58f5aa7",
- "guest_bytes": 89164,
+ "address_list_sha256": "522c98add10399a34e020849e624978f98ca3eea41a6397233b9dda5e3b4de0c",
+ "sha256": "948e122003dfd656f21e783e999ff2abe30b4efc92bde88f8b2981dbf7a0bb94",
+ "guest_bytes": 95980,
  "by_lane": {
-  "laneB2s": 590,
-  "laneB2s_v1_00": 467
+  "laneB2s": 639,
+  "laneB2s_v1_00": 450
  },
  "witnesses": {
   "821500B0": {
@@ -2388,6 +2420,82 @@
    "u64_repair": null,
    "body_sha256": "ea1cbedc6523b4e735cebb8724c22bf4912ec6f8d48138aee5b1cc875e101bcc"
   },
+  "8215F8E0": {
+   "name": "fn_8215F8E0",
+   "fid": 107521,
+   "size": 220,
+   "src_sha256": "c856a54656dc19a2c7c1966708b09bcf15d22239626512d4fc8d80d836bc7d89",
+   "orig_sha256": "391692e0040e71c2c55a0a47621064e49cdae7d93b3b004e60d46e3609993981",
+   "lane_mode": "laneB2s",
+   "layout": "param-home",
+   "witness": {
+    "name": "fn_8215F8E0",
+    "ok": 942,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 48,
+    "arghi": 144,
+    "calls": 1086,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 321,
+    "edge": 102,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 491,
+    "nr_ok": 491,
+    "hit_ok": 0,
+    "nr_fp": 136809,
+    "nr_nan": 60359,
+    "first": ""
+   },
+   "cov_sites": [
+    5,
+    5
+   ],
+   "cov_blocks": [
+    4,
+    4
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "n/a",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "killed",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "7cfae992c31c9d0759e9faa3c112d1570abfe5e6fab1c7487194ef512df42d82",
+   "gated_body_sha256": "d7fc8d4a99facbb7863c63536e04bb84b61caf0d190545c3816fb8864fee5e35",
+   "guest_names": {
+    "records": [
+     "Unk_8215F8E0",
+     "Unk_82906700"
+    ],
+    "members": [
+     "unk08",
+     "unk20"
+    ]
+   }
+  },
   "82160950": {
    "name": "fn_82160950",
    "fid": 107538,
@@ -3157,6 +3265,101 @@
     ]
    }
   },
+  "8216C170": {
+   "name": "fn_8216C170",
+   "fid": 107689,
+   "size": 260,
+   "src_sha256": "c106dc9ad0109ed72d583f9f3d1cc36b9308ba7dc3b1ce6d0ea325d5bbe7d1f6",
+   "orig_sha256": "096f5231a140990e7f0de1532c5d58846a9639705a9762287715fa4a0f0b4da8",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_8216C170#1",
+    "ok": 849,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 730,
+    "calls": 1313,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 281,
+    "edge": 9,
+    "naneq": 30,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 402,
+    "nr_ok": 402,
+    "hit_ok": 0,
+    "nr_fp": 224634,
+    "nr_nan": 99382,
+    "first": ""
+   },
+   "cov_sites": [
+    3,
+    3
+   ],
+   "cov_blocks": [
+    5,
+    5
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "n/a",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "killed",
+     "ffuse": "n/a"
+    },
+    "fnan": "pass",
+    "fnan_sites": [
+     {
+      "site": "((uint8_t)!sw_fgt(",
+      "v": "killed",
+      "hit_ok": 4
+     }
+    ],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "f9623dcde015b41068db56ad0acd669821a9b6fd4e902e9e3967a529f8b067ca",
+   "gated_body_sha256": "7dcedb962efc6fa98415b62a0fab690eed101d6dabbe9561eab214ad89c14bc4",
+   "guest_names": {
+    "records": [
+     "Unk_820EACD0",
+     "Unk_8216C170",
+     "Unk_8216C170_2",
+     "Unk_8216C170_3",
+     "Unk_8216C170_4",
+     "Unk_82906540"
+    ],
+    "members": [
+     "unk18",
+     "unk1c",
+     "unk2c",
+     "unk30",
+     "unk34",
+     "unk7c",
+     "unk90",
+     "unkb8c",
+     "unkc",
+     "unke0",
+     "unke8"
+    ]
+   }
+  },
   "82170028": {
    "name": "fn_82170028",
    "fid": 107715,
@@ -3677,59 +3880,52 @@
    "name": "fn_8217C418",
    "fid": 107869,
    "size": 212,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": null,
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 0,
-    "vmx": false
-   },
-   "src_sha256": "7e4da3fe4dcbe2b1046fc4c9d47e8da6eb20c35e11661b22dc129cdfaebe6688",
+   "src_sha256": "9191f43d1ccb8611d6b8fda6d5d25cb77985deb7b10ccbf8713f74b135b40e5c",
    "orig_sha256": "1b3173f56346f86f43bf9b392e3e0255866807d31e6f0b22ca09fe8e26a6e299",
-   "harness": {
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
     "name": "fn_8217C418",
-    "ok": 858,
+    "ok": 846,
     "fail": 0,
-    "r3hi": 17,
+    "r3hi": 38,
     "lrdiff": 0,
-    "arghi": 2,
-    "calls": 2574,
+    "arghi": 48,
+    "calls": 2538,
     "skip_runaway": 0,
     "skip_timeout": 0,
     "skip_crash": 0,
     "skip_fpe": 0,
-    "ftz_trials": 265,
-    "edge": 18,
+    "ftz_trials": 261,
+    "edge": 6,
     "naneq": 0,
     "forced_trials": 0,
     "fcmp_forced": 0,
     "fcmp_count_diff": 0,
-    "nr_trials": 432,
-    "nr_ok": 432,
+    "nr_trials": 426,
+    "nr_ok": 426,
     "hit_ok": 0,
-    "nr_fp": 149800,
-    "nr_nan": 66333,
+    "nr_fp": 146683,
+    "nr_nan": 64908,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     1,
-     1
-    ],
-    "cov_sites": [
-     3,
-     3
-    ]
-   },
+   "cov_sites": [
+    3,
+    3
+   ],
+   "cov_blocks": [
+    1,
+    1
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "killed",
      "ret": "killed",
      "lit": "killed",
-     "fld": "n/a",
+     "fld": "killed",
      "ind": "n/a",
      "stk": "n/a",
      "lanea": "n/a",
@@ -3739,7 +3935,31 @@
      "ffuse": "n/a"
     },
     "fnan": "n/a",
-    "fnan_sites": []
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "5aa2174bf4424c0f7a0d4c7bd00872d07e1092eaee6070db99a0074ac7d68839",
+   "gated_body_sha256": "6958f23cb50ed89f685d27f8c5ea3b172fc95b3edddc217bd3e9da78bfbc146a",
+   "guest_names": {
+    "records": [
+     "Unk_8217C418"
+    ],
+    "members": [
+     "unk1E1B0",
+     "unk1E1B8",
+     "unk1E1BC",
+     "unk1E1C0",
+     "unk1E1C4",
+     "unk1E1C8",
+     "unk1E1CC",
+     "unk1E1D0",
+     "unk1E1D4",
+     "unk3C",
+     "unk40",
+     "unk48",
+     "vtable"
+    ]
    }
   },
   "821861E0": {
@@ -4155,6 +4375,91 @@
     "fnan_sites": []
    }
   },
+  "8218BEE0": {
+   "name": "fn_8218BEE0",
+   "fid": 108141,
+   "size": 296,
+   "src_sha256": "0a993b48fc77d1d8c651bc075890cfc15d5a7093bb7653446abcc5d5fdf2baec",
+   "orig_sha256": "fe134960757fe4f69bb4c74ebbc424411ae968458b64fe422fde08101d056c2b",
+   "lane_mode": "laneB2s",
+   "layout": "derived",
+   "witness": {
+    "name": "fn_8218BEE0#0",
+    "ok": 850,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 0,
+    "calls": 1713,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 265,
+    "edge": 10,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 430,
+    "nr_ok": 430,
+    "hit_ok": 0,
+    "nr_fp": 400051,
+    "nr_nan": 175896,
+    "first": ""
+   },
+   "cov_sites": [
+    4,
+    4
+   ],
+   "cov_blocks": [
+    10,
+    10
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "pass",
+    "fnan_sites": [
+     {
+      "site": "sw_flt(",
+      "v": "killed",
+      "hit_ok": 0
+     }
+    ],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "44dac0d0848ff6508a8cedd5930202fd85537622a46289bb3449b58313c7c944",
+   "gated_body_sha256": "0dd0f394109d44ba3e5976673243465cdb2f788248ee98a5eb61387b64030e67",
+   "guest_names": {
+    "records": [
+     "Unk_8218BEE0",
+     "Unk_8218BEE0_2",
+     "Unk_8218BEE0_3"
+    ],
+    "members": [
+     "unk00",
+     "unk02",
+     "unk0C",
+     "vtable"
+    ]
+   }
+  },
   "8218C680": {
    "name": "fn_8218C680",
    "fid": 108146,
@@ -4362,6 +4667,82 @@
      "unkB4",
      "unkB8",
      "vtable"
+    ]
+   }
+  },
+  "82190858": {
+   "name": "fn_82190858",
+   "fid": 108247,
+   "size": 44,
+   "src_sha256": "1d34fcedf1b93d0ff8816cda0ebf5f56e6a68c4e7410a87e09b259dc701e8894",
+   "orig_sha256": "7666a42dd7c3403ef34c9cb7fa7e3eba9171263e1e7ddcf2c83fc9cc57ac3ef6",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_82190858",
+    "ok": 842,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 0,
+    "calls": 709,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 267,
+    "edge": 2,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 438,
+    "nr_ok": 438,
+    "hit_ok": 0,
+    "nr_fp": 99846,
+    "nr_nan": 43639,
+    "first": ""
+   },
+   "cov_sites": [
+    1,
+    1
+   ],
+   "cov_blocks": [
+    2,
+    2
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "killed",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "93241bf512024b7d44d946460c89ff9143d8033f117c119173ca38756ab50f96",
+   "gated_body_sha256": "1000937820ed060c34613d7fed1e64c60c904dc57e50491171959a365cbe5bbd",
+   "guest_names": {
+    "records": [
+     "IObject",
+     "Owner"
+    ],
+    "members": [
+     "Get",
+     "m_pObject"
     ]
    }
   },
@@ -5525,6 +5906,97 @@
    "u64_repair": null,
    "body_sha256": "29c589f460a217e42e35fa1424d0e9dd2cb96eb5fd4859b88a5e82a2f44449a9"
   },
+  "8219B658": {
+   "name": "fn_8219B658",
+   "fid": 108544,
+   "size": 240,
+   "src_sha256": "2a42ed64ff5e0d4aca478b39101d0b2a93c09814522eb3aca70ed7568978aa3d",
+   "orig_sha256": "18e3be3a89d5779c7c07a9ded58dfa1cba928a1b1229fbb161a99a0abb58726e",
+   "lane_mode": "laneB2s",
+   "layout": "None/nan:b",
+   "witness": {
+    "name": "fn_8219B658#4",
+    "ok": 858,
+    "fail": 0,
+    "r3hi": 112,
+    "lrdiff": 0,
+    "arghi": 51,
+    "calls": 3007,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 282,
+    "edge": 18,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 411,
+    "nr_ok": 411,
+    "hit_ok": 0,
+    "nr_fp": 291489,
+    "nr_nan": 128591,
+    "first": ""
+   },
+   "cov_sites": [
+    6,
+    6
+   ],
+   "cov_blocks": [
+    5,
+    5
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "pass",
+    "fnan_sites": [
+     {
+      "site": "sw_fgt(",
+      "v": "killed",
+      "hit_ok": 0
+     }
+    ],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "d5ff367c278c94d1939b2b0d181bedae32b95cd73791b6c6f84bbd5e559e961b",
+   "gated_body_sha256": "c87a747661af3db5ed9a1ba0b5644502561536650369cf9573050e4785836cdb",
+   "guest_names": {
+    "records": [
+     "Unk_8219B658",
+     "Unk_8219B658_2",
+     "Unk_8219B658_3",
+     "Unk_8219B658_4",
+     "Unk_8219B658_5",
+     "Unk_8219B658_6"
+    ],
+    "members": [
+     "unk18",
+     "unk1c",
+     "unk20",
+     "unk24",
+     "unk28",
+     "unkec",
+     "vtable"
+    ]
+   }
+  },
   "8219C648": {
    "name": "fn_8219C648",
    "fid": 108567,
@@ -6228,6 +6700,90 @@
    "u64_repair": null,
    "body_sha256": "620774dbf38fa0d2d69086315eeacd870c5349a31a798552b3f11cfedaa12a71"
   },
+  "8219F9D0": {
+   "name": "fn_8219F9D0",
+   "fid": 108668,
+   "size": 288,
+   "src_sha256": "f4bb3145cd9412d28d1fda7eb68553f1e11dd34b09f5729b74f33f4217da675d",
+   "orig_sha256": "b94bffb3875db494fbad63dfa0fa7e573921148d1655e4bc8d6165da09d5dbd1",
+   "lane_mode": "laneB2s",
+   "layout": "derived",
+   "witness": {
+    "name": "fn_8219F9D0#0",
+    "ok": 847,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 0,
+    "calls": 2788,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 297,
+    "edge": 7,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 424,
+    "nr_ok": 424,
+    "hit_ok": 0,
+    "nr_fp": 228835,
+    "nr_nan": 101195,
+    "first": ""
+   },
+   "cov_sites": [
+    6,
+    6
+   ],
+   "cov_blocks": [
+    7,
+    7
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "dd44993883e1d1f510747e8b421716a885f025736eacc7d15a2871ac69e10ec8",
+   "gated_body_sha256": "2686809b10dce9ba69072d8f0f257066f9138dc769bc8e54db5819f9b43ed272",
+   "guest_names": {
+    "records": [
+     "Unk_8219F9D0",
+     "Unk_8219F9D0_2",
+     "Unk_8219F9D0_3",
+     "Unk_8219F9D0_4",
+     "Unk_8219F9D0_5"
+    ],
+    "members": [
+     "unk0C",
+     "unk10",
+     "unk14",
+     "unk28",
+     "unk2C",
+     "unk30",
+     "vtable"
+    ]
+   }
+  },
   "821A0388": {
    "name": "fn_821A0388",
    "fid": 108676,
@@ -6767,6 +7323,267 @@
     },
     "fnan": "n/a",
     "fnan_sites": []
+   }
+  },
+  "821A3F20": {
+   "name": "fn_821A3F20",
+   "fid": 108775,
+   "size": 240,
+   "src_sha256": "e5081378f429bf36370cbdd11ce17c390ea4a3a26dd60b0fd89c7f55eab805ba",
+   "orig_sha256": "ba225c4423b7e523c2f9afc366d01121f9d1fffbd76a159b44f8135ba859aaaf",
+   "lane_mode": "laneB2s",
+   "layout": "packed-end",
+   "witness": {
+    "name": "fn_821A3F20#0",
+    "ok": 852,
+    "fail": 0,
+    "r3hi": 49,
+    "lrdiff": 0,
+    "arghi": 0,
+    "calls": 852,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 272,
+    "edge": 12,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 423,
+    "nr_ok": 423,
+    "hit_ok": 0,
+    "nr_fp": 396096,
+    "nr_nan": 174658,
+    "first": ""
+   },
+   "cov_sites": [
+    1,
+    1
+   ],
+   "cov_blocks": [
+    3,
+    3
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "837c9cedd6c415e0760466ee7cf1fa60798468dbcd62393367b06c6208b520da",
+   "gated_body_sha256": "98e8f7972bbb13be4501d524112ce093e212bc6893f59b5de1bd7d0d3c3fd8e8",
+   "guest_names": {
+    "records": [
+     "Unk_8219ADE0",
+     "Unk_8219ADE0_2",
+     "Unk_8219ADE0_E",
+     "Unk_8219ADE0_O",
+     "Unk_8219ADE0_R",
+     "Unk_8219ADE0_R_2",
+     "Unk_82906700"
+    ],
+    "members": [
+     "unk00",
+     "unk04",
+     "unk07",
+     "unk08",
+     "unk0c",
+     "unk24",
+     "unk28",
+     "vtable"
+    ]
+   }
+  },
+  "821A5070": {
+   "name": "fn_821A5070",
+   "fid": 108805,
+   "size": 240,
+   "src_sha256": "6daf300689cb91958cd08015283fafb2f4a194384eb6e3798974fa7b2deb6237",
+   "orig_sha256": "0fc3b0408a4424c45a71ee3b93b7bcc673d600984ea72d0ac587c3489f28f909",
+   "lane_mode": "laneB2s",
+   "layout": "packed-end",
+   "witness": {
+    "name": "fn_821A5070#0",
+    "ok": 852,
+    "fail": 0,
+    "r3hi": 47,
+    "lrdiff": 0,
+    "arghi": 0,
+    "calls": 852,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 279,
+    "edge": 12,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 430,
+    "nr_ok": 430,
+    "hit_ok": 0,
+    "nr_fp": 342264,
+    "nr_nan": 151454,
+    "first": ""
+   },
+   "cov_sites": [
+    1,
+    1
+   ],
+   "cov_blocks": [
+    3,
+    3
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "f7a43179ae94ee3588cdfc9f089b344d75e2093efb0d48012b980bcbcb01afcf",
+   "gated_body_sha256": "847b1273c8ccd2e7259b9e8bb046514d7eafa811085c18e5d9a2dda5e7b2b380",
+   "guest_names": {
+    "records": [
+     "Unk_8219ADE0",
+     "Unk_8219ADE0_2",
+     "Unk_8219ADE0_E",
+     "Unk_8219ADE0_O",
+     "Unk_8219ADE0_R",
+     "Unk_8219ADE0_R_2",
+     "Unk_82906700"
+    ],
+    "members": [
+     "unk00",
+     "unk04",
+     "unk07",
+     "unk08",
+     "unk0c",
+     "unk24",
+     "unk28",
+     "vtable"
+    ]
+   }
+  },
+  "821A5BB8": {
+   "name": "fn_821A5BB8",
+   "fid": 108824,
+   "size": 240,
+   "src_sha256": "25c8ceb6f4c8f4bdcb720be25f79e4d308d615540f5565c1e1caf2d237a7ec2e",
+   "orig_sha256": "b372ea86ce669cd239cf46c27b25067875b19716cfaaad13c1d858d74ca38469",
+   "lane_mode": "laneB2s",
+   "layout": "packed-end",
+   "witness": {
+    "name": "fn_821A5BB8#0",
+    "ok": 852,
+    "fail": 0,
+    "r3hi": 61,
+    "lrdiff": 0,
+    "arghi": 0,
+    "calls": 852,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 271,
+    "edge": 12,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 427,
+    "nr_ok": 427,
+    "hit_ok": 0,
+    "nr_fp": 391803,
+    "nr_nan": 173781,
+    "first": ""
+   },
+   "cov_sites": [
+    1,
+    1
+   ],
+   "cov_blocks": [
+    3,
+    3
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "2f4e372a7bab3348153180609cb85672348640783aa43a6d5d10bbada0e09e2f",
+   "gated_body_sha256": "50ad2bdb19cde5b163877487c9c5d1ea7848f60588673bb2eea8f9b9af8f3cd0",
+   "guest_names": {
+    "records": [
+     "Unk_8219ADE0",
+     "Unk_8219ADE0_2",
+     "Unk_8219ADE0_E",
+     "Unk_8219ADE0_O",
+     "Unk_8219ADE0_R",
+     "Unk_8219ADE0_R_2",
+     "Unk_82906700"
+    ],
+    "members": [
+     "unk00",
+     "unk04",
+     "unk07",
+     "unk08",
+     "unk0c",
+     "unk24",
+     "unk28",
+     "vtable"
+    ]
    }
   },
   "821A6E78": {
@@ -14826,6 +15643,76 @@
     ]
    }
   },
+  "821D0C18": {
+   "name": "fn_821D0C18",
+   "fid": 109954,
+   "size": 220,
+   "src_sha256": "cadbf6a1654383ba509c52a2980c61fa82c49ab8438ba52ee531a71ff5d059a6",
+   "orig_sha256": "16826213a99c4353615ec3895cf00bc91588dc5b7a77555038d4c0f637c96d9a",
+   "lane_mode": "laneB2s",
+   "layout": "derived",
+   "witness": {
+    "name": "fn_821D0C18#0",
+    "ok": 870,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 610,
+    "calls": 2354,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 288,
+    "edge": 30,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 401,
+    "nr_ok": 401,
+    "hit_ok": 0,
+    "nr_fp": 336814,
+    "nr_nan": 149338,
+    "first": ""
+   },
+   "cov_sites": [
+    3,
+    3
+   ],
+   "cov_blocks": [
+    5,
+    5
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "killed",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "381fdec159dbe56387b29f7a3896b9f972011784d1b4470f7f14d708a86324bf",
+   "gated_body_sha256": "381fdec159dbe56387b29f7a3896b9f972011784d1b4470f7f14d708a86324bf",
+   "guest_names": {
+    "records": [],
+    "members": []
+   }
+  },
   "821D10F8": {
    "name": "fn_821D10F8",
    "fid": 109964,
@@ -16550,6 +17437,96 @@
    },
    "u64_repair": null,
    "body_sha256": "7d01a61955f36076b6a82f8dc4f5a3b959a511e201eb6c6bbcaed8c812e4ab0a"
+  },
+  "821E4EB8": {
+   "name": "fn_821E4EB8",
+   "fid": 110392,
+   "size": 256,
+   "src_sha256": "340e0bc8d79a33fa4400fb380cfe58c23c94273bbc12183188b18b07030e9217",
+   "orig_sha256": "12a2feca52b85ed2b77c802364ff8cb8b00200eff95584209b2691529cd2ed72",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_821E4EB8",
+    "ok": 850,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 501,
+    "calls": 4637,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 292,
+    "edge": 10,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 444,
+    "nr_ok": 444,
+    "hit_ok": 0,
+    "nr_fp": 195791,
+    "nr_nan": 86936,
+    "first": ""
+   },
+   "cov_sites": [
+    6,
+    6
+   ],
+   "cov_blocks": [
+    4,
+    4
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "killed",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "killed",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "9bafbe84e1f613976ca9d2adacf4f9062ddd9fe6bc48b9af6383c01ee638d43a",
+   "gated_body_sha256": "4382e68c2d207580a31cfbbfe74af0ced96569f614c566b21f833122e35cf880",
+   "guest_names": {
+    "records": [
+     "Unk_821E4EB8",
+     "Unk_821E4EB8_2",
+     "Unk_821E4EB8_3",
+     "Unk_821E4EB8_4",
+     "Unk_821E4EB8_5"
+    ],
+    "members": [
+     "field_04",
+     "field_08",
+     "field_0C",
+     "field_10",
+     "field_14",
+     "field_18",
+     "field_1C",
+     "field_28",
+     "field_40",
+     "field_88",
+     "field_8C",
+     "field_A8",
+     "vtable"
+    ]
+   }
   },
   "821E5068": {
    "name": "fn_821E5068",
@@ -18835,59 +19812,52 @@
    "name": "fn_82210A78",
    "fid": 111245,
    "size": 60,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": null,
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 0,
-    "vmx": false
-   },
-   "src_sha256": "f829eb843e1b5471548be1a5c6e8267f7d05fbc92dbbc8f14625a99ed274f255",
+   "src_sha256": "63158fbf079d65ee1fc7a49493f92f3da55f81bff23976a76bad7a7d5faf940a",
    "orig_sha256": "7cead28cb51f3dce435400b4a78c4016bc3eb6e05bba367cbf0b669a13de4d83",
-   "harness": {
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
     "name": "fn_82210A78#0",
-    "ok": 872,
+    "ok": 844,
     "fail": 0,
     "r3hi": 0,
     "lrdiff": 0,
-    "arghi": 1,
-    "calls": 872,
+    "arghi": 246,
+    "calls": 844,
     "skip_runaway": 0,
     "skip_timeout": 0,
     "skip_crash": 0,
     "skip_fpe": 0,
-    "ftz_trials": 299,
-    "edge": 32,
+    "ftz_trials": 293,
+    "edge": 4,
     "naneq": 0,
     "forced_trials": 0,
     "fcmp_forced": 0,
     "fcmp_count_diff": 0,
-    "nr_trials": 464,
-    "nr_ok": 464,
+    "nr_trials": 451,
+    "nr_ok": 451,
     "hit_ok": 0,
-    "nr_fp": 121013,
-    "nr_nan": 53558,
+    "nr_fp": 101868,
+    "nr_nan": 45586,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     1,
-     1
-    ],
-    "cov_sites": [
-     1,
-     1
-    ]
-   },
+   "cov_sites": [
+    1,
+    1
+   ],
+   "cov_blocks": [
+    1,
+    1
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "killed",
      "ret": "killed",
      "lit": "killed",
-     "fld": "n/a",
+     "fld": "killed",
      "ind": "killed",
      "stk": "n/a",
      "lanea": "n/a",
@@ -18897,7 +19867,24 @@
      "ffuse": "n/a"
     },
     "fnan": "n/a",
-    "fnan_sites": []
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "17cbce0e291f2c7bb9c8969ab09cabd62173d201d19e1cbc053605afcdb33b4c",
+   "gated_body_sha256": "4940a7a31f1d2a44c7bf604b453e694d0aa614fcdbefee6484addb886dcc872e",
+   "guest_names": {
+    "records": [
+     "Unk_82210A78",
+     "Unk_82210A78_2"
+    ],
+    "members": [
+     "unk10",
+     "unk40",
+     "unk41",
+     "unk54",
+     "vtable"
+    ]
    }
   },
   "82210AB8": {
@@ -23119,6 +24106,98 @@
     "members": [
      "unk00",
      "unk04"
+    ]
+   }
+  },
+  "8227ECC0": {
+   "name": "fn_8227ECC0",
+   "fid": 112987,
+   "size": 252,
+   "src_sha256": "293d7fde6201a29d0dfced46f3d9df27528f770abcdf4fac1a43c524b1bf8fca",
+   "orig_sha256": "458402b2ba6c47cec19524cfec0cc16f388372e446359cfb0ca3b326269e150e",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_8227ECC0#0",
+    "ok": 848,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 5,
+    "calls": 2672,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 273,
+    "edge": 8,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 418,
+    "nr_ok": 418,
+    "hit_ok": 0,
+    "nr_fp": 135889,
+    "nr_nan": 59883,
+    "first": ""
+   },
+   "cov_sites": [
+    4,
+    4
+   ],
+   "cov_blocks": [
+    5,
+    5
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "6251064d4dd0b7372e4b58fd0c72785eb53cef22720921d0bf68de1cef85b875",
+   "gated_body_sha256": "c175264d1cd3ed3a1e466ba0f193a389d537325c0ff38e060415236dd38ff411",
+   "guest_names": {
+    "records": [
+     "Unk_8227ECC0",
+     "Unk_8227ECC0_2",
+     "Unk_8227ECC0_3"
+    ],
+    "members": [
+     "field_00",
+     "unk00",
+     "unk04",
+     "unk08",
+     "unk0C",
+     "unk10",
+     "unk14",
+     "unk18",
+     "unk1C",
+     "unk38",
+     "unk3C",
+     "unk40",
+     "unkA4",
+     "unkE0",
+     "unkF0",
+     "unkF4",
+     "vtable"
     ]
    }
   },
@@ -28475,6 +29554,90 @@
     "fnan_sites": []
    }
   },
+  "8229AC30": {
+   "name": "fn_8229AC30",
+   "fid": 113878,
+   "size": 260,
+   "src_sha256": "051329deb9cc5687807f360a8176997803763e121be6bb8d248e04c26023f859",
+   "orig_sha256": "e64dff45343a16829e04e8ee4a2311ab6aafd3f5a6f3edb1974cb9217ac997ff",
+   "lane_mode": "laneB2s",
+   "layout": "derived",
+   "witness": {
+    "name": "fn_8229AC30#0",
+    "ok": 947,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 0,
+    "calls": 1638,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 309,
+    "edge": 107,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 506,
+    "nr_ok": 506,
+    "hit_ok": 0,
+    "nr_fp": 326832,
+    "nr_nan": 144113,
+    "first": ""
+   },
+   "cov_sites": [
+    2,
+    2
+   ],
+   "cov_blocks": [
+    6,
+    6
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "n/a",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "cb6a20c696b987bf416537b8c26f00c996770d81b6989252c7bff4e4760ee9cd",
+   "gated_body_sha256": "5af445f850f90b14118fab3a79e8f58c06a951d5dc6a610d9352be23b99a1b3d",
+   "guest_names": {
+    "records": [
+     "Buf",
+     "Mgr",
+     "Unk_8229B258",
+     "Value"
+    ],
+    "members": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "e",
+     "f",
+     "g",
+     "v"
+    ]
+   }
+  },
   "8229D388": {
    "name": "fn_8229D388",
    "fid": 113914,
@@ -30476,6 +31639,160 @@
    "u64_repair": null,
    "body_sha256": "38614db7451506b03a2a4c18c6638844a645254043935208a30109544ed2dcba"
   },
+  "822B8BC0": {
+   "name": "fn_822B8BC0",
+   "fid": 114680,
+   "size": 304,
+   "src_sha256": "9f0c45a4681c25cceb121298bf55f6ab74dfeca6ce40ea37c191bc74930b84b7",
+   "orig_sha256": "a870efe907feae8fc2c138f9179a7df20a990a7c3b2be8d17438151a3a848d3f",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_822B8BC0",
+    "ok": 948,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 867,
+    "arghi": 0,
+    "calls": 1164,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 323,
+    "edge": 108,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 487,
+    "nr_ok": 487,
+    "hit_ok": 0,
+    "nr_fp": 145675,
+    "nr_nan": 64334,
+    "first": ""
+   },
+   "cov_sites": [
+    4,
+    4
+   ],
+   "cov_blocks": [
+    4,
+    4
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "n/a",
+     "ret": "n/a",
+     "lit": "killed",
+     "fld": "n/a",
+     "ind": "n/a",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "killed",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "5adadf155cb7d469a966db57dca703d7d51bd4c547af2f36fe967928c90f95b4",
+   "gated_body_sha256": "5adadf155cb7d469a966db57dca703d7d51bd4c547af2f36fe967928c90f95b4",
+   "guest_names": {
+    "records": [],
+    "members": []
+   }
+  },
+  "822BE9E8": {
+   "name": "fn_822BE9E8",
+   "fid": 114764,
+   "size": 264,
+   "src_sha256": "b81f290490405760ab637e5046ffff17762699cd912b53e8629aef6a7d0d5dff",
+   "orig_sha256": "ac42fd221d09eb0b1d0ec51b0a7acbbbed2b34306f49ee972cd313943f0a6a64",
+   "lane_mode": "laneB2s",
+   "layout": "packed-end",
+   "witness": {
+    "name": "fn_822BE9E8#0",
+    "ok": 857,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 0,
+    "calls": 715,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 283,
+    "edge": 17,
+    "naneq": 47,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 469,
+    "nr_ok": 469,
+    "hit_ok": 0,
+    "nr_fp": 318379,
+    "nr_nan": 141668,
+    "first": ""
+   },
+   "cov_sites": [
+    1,
+    1
+   ],
+   "cov_blocks": [
+    2,
+    2
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "killed",
+     "fcall": "n/a",
+     "ffuse": "killed"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "b6ca87a9cbc3c6b7ec98e79ec11801efc787e753cb85e9f800dfea342afc6cd9",
+   "gated_body_sha256": "f83dc4701d8dbb317d0174c4d10981c5f853051dd61af50dac5e6682a80c7f16",
+   "guest_names": {
+    "records": [
+     "Unk_822BE9E8",
+     "Unk_822BE9E8_2",
+     "Unk_822BE9E8_3",
+     "Unk_822BE9E8_4",
+     "Unk_82906700"
+    ],
+    "members": [
+     "unk00",
+     "unk04",
+     "unk08",
+     "unk0C",
+     "unk10",
+     "unk14",
+     "unk3C"
+    ]
+   }
+  },
   "822C0CF8": {
    "name": "fn_822C0CF8",
    "fid": 114793,
@@ -30629,6 +31946,90 @@
      "unk1c",
      "unk4",
      "vtable"
+    ]
+   }
+  },
+  "822C2098": {
+   "name": "fn_822C2098",
+   "fid": 114814,
+   "size": 224,
+   "src_sha256": "6825cc61af4bc903d4f06ec8608d8d1f7f1a5b35d76dd0926c0669ae9970801a",
+   "orig_sha256": "21ef88cdd6a1f025744a985829fc82935de5c93b83dbceb63e91a7061645badb",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_822C2098#0",
+    "ok": 893,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 893,
+    "arghi": 0,
+    "calls": 1482,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 295,
+    "edge": 53,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 444,
+    "nr_ok": 444,
+    "hit_ok": 0,
+    "nr_fp": 263478,
+    "nr_nan": 117138,
+    "first": ""
+   },
+   "cov_sites": [
+    2,
+    2
+   ],
+   "cov_blocks": [
+    3,
+    3
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "killed",
+     "ffuse": "n/a"
+    },
+    "fnan": "pass",
+    "fnan_sites": [
+     {
+      "site": "sw_flt(",
+      "v": "killed",
+      "hit_ok": 0
+     }
+    ],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "caff7c63b2899dcd9c9771e18cb84155f3132c209050499fbe39727010506072",
+   "gated_body_sha256": "29c88a5b26baa52df39e8e1a8a2dbdfd4c856b5924ec8420863c22461e4106ac",
+   "guest_names": {
+    "records": [
+     "Unk_822C2098",
+     "Unk_822C2098_2"
+    ],
+    "members": [
+     "unk00",
+     "unk04",
+     "unk10",
+     "unk14"
     ]
    }
   },
@@ -31143,6 +32544,91 @@
    },
    "u64_repair": null,
    "body_sha256": "0fc6881b1b15bbdbc9984487caf5a2e88cfdcd76aec461bff65da20df939591d"
+  },
+  "822C98A0": {
+   "name": "fn_822C98A0",
+   "fid": 114971,
+   "size": 300,
+   "src_sha256": "fabc2705ff5cd5db8decd7d1c94047a01a63e77c939562bfd90398fcc67c7a04",
+   "orig_sha256": "b2a668ce226e43bc5d9d49211df897b665c2c089eb812cd37b39130678e798fd",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_822C98A0#0",
+    "ok": 845,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 582,
+    "arghi": 12,
+    "calls": 2009,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 274,
+    "edge": 5,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 464,
+    "nr_ok": 464,
+    "hit_ok": 0,
+    "nr_fp": 329585,
+    "nr_nan": 146147,
+    "first": ""
+   },
+   "cov_sites": [
+    3,
+    3
+   ],
+   "cov_blocks": [
+    4,
+    4
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "killed",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "c18d529caceeaaed8cf2e4df9f6085ae80651cc088f9f5bdccb659ee3ba71492",
+   "gated_body_sha256": "faa108d9abda7942bd605ce2b92d2026818eca7de9bec25d90d7fb630996a959",
+   "guest_names": {
+    "records": [
+     "Unk_822C98A0",
+     "Unk_822C98A0_2",
+     "Unk_822C98A0_3",
+     "Unk_822C98A0_4",
+     "Unk_822C98A0_5",
+     "Unk_822C98A0_6",
+     "Unk_822C98A0_7"
+    ],
+    "members": [
+     "field_08",
+     "field_B90",
+     "unk14",
+     "unk18",
+     "unk20",
+     "vtable"
+    ]
+   }
   },
   "822CED80": {
    "name": "fn_822CED80",
@@ -32071,75 +33557,6 @@
     "fnan_sites": []
    }
   },
-  "822ECE28": {
-   "name": "fn_822ECE28",
-   "fid": 115460,
-   "size": 140,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": null,
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 0,
-    "vmx": false
-   },
-   "src_sha256": "9c2eb561abfc2f44fa17d4d18f33df17c69e313f6bba40b4e3c072f61c2bce5f",
-   "orig_sha256": "d26bda414d9ee9a975687865b34bb1bba392b6b7090700576a1bc4f17e10b6e8",
-   "harness": {
-    "name": "fn_822ECE28#0",
-    "ok": 861,
-    "fail": 0,
-    "r3hi": 0,
-    "lrdiff": 0,
-    "arghi": 210,
-    "calls": 2583,
-    "skip_runaway": 0,
-    "skip_timeout": 0,
-    "skip_crash": 0,
-    "skip_fpe": 0,
-    "ftz_trials": 307,
-    "edge": 21,
-    "naneq": 0,
-    "forced_trials": 0,
-    "fcmp_forced": 0,
-    "fcmp_count_diff": 0,
-    "nr_trials": 429,
-    "nr_ok": 429,
-    "hit_ok": 0,
-    "nr_fp": 209357,
-    "nr_nan": 92669,
-    "first": ""
-   },
-   "cov": {
-    "cov_blocks": [
-     1,
-     1
-    ],
-    "cov_sites": [
-     3,
-     3
-    ]
-   },
-   "controls": {
-    "first": {
-     "call": "killed",
-     "ret": "killed",
-     "lit": "killed",
-     "fld": "n/a",
-     "ind": "killed",
-     "stk": "n/a",
-     "lanea": "n/a",
-     "varg": "n/a",
-     "fret": "n/a",
-     "fcall": "killed",
-     "ffuse": "n/a"
-    },
-    "fnan": "n/a",
-    "fnan_sites": []
-   }
-  },
   "822EE6D8": {
    "name": "fn_822EE6D8",
    "fid": 115486,
@@ -33017,21 +34434,13 @@
    "name": "fn_822F5418",
    "fid": 115672,
    "size": 112,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": null,
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 0,
-    "vmx": false
-   },
-   "src_sha256": "7b59ec9377daf8a806daf9da910f708d98b39bb98562039de3cc9f2c9ab3be5b",
+   "src_sha256": "ed0162e9de860ea78570035a8279e8925ac66458d9918c163a74e9fbb74f6e01",
    "orig_sha256": "6b1039d8f833755a7227d9b3ad3592bb94e441c4b86260cca3993a00c6aaf968",
-   "harness": {
-    "name": "fn_822F5418#0",
-    "ok": 857,
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_822F5418",
+    "ok": 845,
     "fail": 0,
     "r3hi": 0,
     "lrdiff": 0,
@@ -33041,35 +34450,36 @@
     "skip_timeout": 0,
     "skip_crash": 0,
     "skip_fpe": 0,
-    "ftz_trials": 289,
-    "edge": 17,
+    "ftz_trials": 288,
+    "edge": 5,
     "naneq": 0,
     "forced_trials": 0,
     "fcmp_forced": 0,
     "fcmp_count_diff": 0,
-    "nr_trials": 417,
-    "nr_ok": 417,
+    "nr_trials": 411,
+    "nr_ok": 411,
     "hit_ok": 0,
-    "nr_fp": 170307,
-    "nr_nan": 75361,
+    "nr_fp": 167716,
+    "nr_nan": 74006,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     1,
-     1
-    ],
-    "cov_sites": [
-     0,
-     0
-    ]
-   },
+   "cov_sites": [
+    0,
+    0
+   ],
+   "cov_blocks": [
+    1,
+    1
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "n/a",
      "ret": "n/a",
      "lit": "killed",
-     "fld": "n/a",
+     "fld": "killed",
      "ind": "n/a",
      "stk": "n/a",
      "lanea": "n/a",
@@ -33079,7 +34489,40 @@
      "ffuse": "n/a"
     },
     "fnan": "n/a",
-    "fnan_sites": []
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "9f8545d53c9070bd171a05bfd7f5a8fc15fb75d9ff37df9c8daee8c19dd89f7a",
+   "gated_body_sha256": "993b9f771eaea0c9b0acbdb62e481a7549fcf0fb2398ff3abbf9488d2a4aa077",
+   "guest_names": {
+    "records": [
+     "Node",
+     "Unk_822F5418",
+     "Unk_822F5418_2",
+     "Unk_822F5418_3"
+    ],
+    "members": [
+     "flags",
+     "hash",
+     "state",
+     "unk00",
+     "unk04",
+     "unk07",
+     "unk08",
+     "unk0C",
+     "unk10",
+     "unk14",
+     "unk18",
+     "unk1C",
+     "unk20",
+     "unk24",
+     "unk3D4",
+     "unk430",
+     "vtable",
+     "x",
+     "y"
+    ]
    }
   },
   "822F55F0": {
@@ -35253,6 +36696,82 @@
    },
    "u64_repair": null,
    "body_sha256": "5ce4d1c49c1e7af305b8b0d578a22667d0bad96e500d83f6bb96d860adaad304"
+  },
+  "822FAAA0": {
+   "name": "fn_822FAAA0",
+   "fid": 115967,
+   "size": 80,
+   "src_sha256": "591e94f024535d9cfedd7cfbd6a9603e765db1df85f40d2b340661600c9cd3d6",
+   "orig_sha256": "c346f38b2aa394c70aa94f5d11e33c74ad8ae76888756436bd2a68a580b5ae6d",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_822FAAA0#0",
+    "ok": 845,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 0,
+    "calls": 845,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 296,
+    "edge": 5,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 418,
+    "nr_ok": 418,
+    "hit_ok": 0,
+    "nr_fp": 139835,
+    "nr_nan": 62034,
+    "first": ""
+   },
+   "cov_sites": [
+    1,
+    1
+   ],
+   "cov_blocks": [
+    2,
+    2
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "n/a",
+     "ind": "n/a",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "pass",
+    "fnan_sites": [
+     {
+      "site": "sw_fgt(",
+      "v": "killed",
+      "hit_ok": 0
+     }
+    ],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "37148bcc11b3b80568b49c47d642981f7810143d78f5d7d6a4c38facb2d4c65b",
+   "gated_body_sha256": "37148bcc11b3b80568b49c47d642981f7810143d78f5d7d6a4c38facb2d4c65b",
+   "guest_names": {
+    "records": [],
+    "members": []
+   }
   },
   "822FAB68": {
    "name": "fn_822FAB68",
@@ -40049,21 +41568,13 @@
    "name": "fn_823037B8",
    "fid": 116473,
    "size": 128,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": null,
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 0,
-    "vmx": false
-   },
-   "src_sha256": "d4066ad2be9aeacedeea573ac62e12d0174ef3c8017f0532e6aa750f753edd9c",
+   "src_sha256": "146bec4bbb2d7186c7c86d50ed554f67d417e81258a9f1d6f232c680cab554bd",
    "orig_sha256": "09e447f05abdc60ad416eb279e930d1607124ea49bfaa988a95dd0cc83b9f55b",
-   "harness": {
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
     "name": "fn_823037B8",
-    "ok": 858,
+    "ok": 849,
     "fail": 0,
     "r3hi": 0,
     "lrdiff": 0,
@@ -40073,35 +41584,36 @@
     "skip_timeout": 0,
     "skip_crash": 0,
     "skip_fpe": 0,
-    "ftz_trials": 289,
-    "edge": 18,
+    "ftz_trials": 286,
+    "edge": 9,
     "naneq": 0,
     "forced_trials": 0,
     "fcmp_forced": 0,
     "fcmp_count_diff": 0,
-    "nr_trials": 449,
-    "nr_ok": 449,
+    "nr_trials": 446,
+    "nr_ok": 446,
     "hit_ok": 0,
-    "nr_fp": 172881,
-    "nr_nan": 76946,
+    "nr_fp": 170261,
+    "nr_nan": 75668,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     1,
-     1
-    ],
-    "cov_sites": [
-     0,
-     0
-    ]
-   },
+   "cov_sites": [
+    0,
+    0
+   ],
+   "cov_blocks": [
+    1,
+    1
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "n/a",
      "ret": "n/a",
      "lit": "killed",
-     "fld": "n/a",
+     "fld": "killed",
      "ind": "n/a",
      "stk": "n/a",
      "lanea": "n/a",
@@ -40111,7 +41623,33 @@
      "ffuse": "n/a"
     },
     "fnan": "n/a",
-    "fnan_sites": []
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "af07ed4e085afa3b576f5cfebac11313c8fa710d93a86c2b2ad11114f88fa7b2",
+   "gated_body_sha256": "ed75aed3e34d24b8fe7d6fdc817d7f313f903020436f10d95a6eb866c61d3a3d",
+   "guest_names": {
+    "records": [
+     "M30",
+     "O30",
+     "Unk_823037B8",
+     "Unk_823037B8_2"
+    ],
+    "members": [
+     "reset",
+     "unk00",
+     "unk04",
+     "unk07",
+     "unk08",
+     "unk0C",
+     "unk10",
+     "unk14",
+     "unk18",
+     "unk1C",
+     "unk20",
+     "vt"
+    ]
    }
   },
   "823054A8": {
@@ -40589,21 +42127,13 @@
    "name": "fn_82306F60",
    "fid": 116650,
    "size": 108,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": null,
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 0,
-    "vmx": false
-   },
-   "src_sha256": "3b1403b1221c6177e0433ffd2d1c1a5b0e94d3d29bcc99867d5cae4abc04847a",
+   "src_sha256": "7cf45b7c0ce0bc641ceab497486afa58ac0bb7074ff1dfaa8c6804736429dbe8",
    "orig_sha256": "3d2c1118a95ed535359c82a54f50e57c85a712ee1b6b470d0f69e4f9227c9ed5",
-   "harness": {
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
     "name": "fn_82306F60",
-    "ok": 854,
+    "ok": 849,
     "fail": 0,
     "r3hi": 0,
     "lrdiff": 0,
@@ -40613,35 +42143,36 @@
     "skip_timeout": 0,
     "skip_crash": 0,
     "skip_fpe": 0,
-    "ftz_trials": 276,
-    "edge": 14,
+    "ftz_trials": 275,
+    "edge": 9,
     "naneq": 0,
     "forced_trials": 0,
     "fcmp_forced": 0,
     "fcmp_count_diff": 0,
-    "nr_trials": 417,
-    "nr_ok": 417,
+    "nr_trials": 415,
+    "nr_ok": 415,
     "hit_ok": 0,
-    "nr_fp": 168966,
-    "nr_nan": 74001,
+    "nr_fp": 167692,
+    "nr_nan": 73799,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     1,
-     1
-    ],
-    "cov_sites": [
-     0,
-     0
-    ]
-   },
+   "cov_sites": [
+    0,
+    0
+   ],
+   "cov_blocks": [
+    1,
+    1
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "n/a",
      "ret": "n/a",
      "lit": "killed",
-     "fld": "n/a",
+     "fld": "killed",
      "ind": "n/a",
      "stk": "n/a",
      "lanea": "n/a",
@@ -40651,7 +42182,33 @@
      "ffuse": "n/a"
     },
     "fnan": "n/a",
-    "fnan_sites": []
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "0f1b66789590672fb6ae40962ee483ad0a5256ecb03090be7c1e8d8ccdce1485",
+   "gated_body_sha256": "1b391a2394f973d4ca6314623e8068ed464b9ccc33706aba54f2a0caa88beb69",
+   "guest_names": {
+    "records": [
+     "A",
+     "B",
+     "R",
+     "S",
+     "Unk_82306F60",
+     "Unk_82306F60_2"
+    ],
+    "members": [
+     "reset",
+     "unk00",
+     "unk04",
+     "unk07",
+     "unk08",
+     "unk0C",
+     "unk10",
+     "unk14",
+     "unk18",
+     "vt"
+    ]
    }
   },
   "82307678": {
@@ -41090,6 +42647,84 @@
      "Unk_820EACD0",
      "Unk_82316400",
      "Unk_82316400_2"
+    ],
+    "members": [
+     "unk1c",
+     "unk20",
+     "vtable"
+    ]
+   }
+  },
+  "823164A0": {
+   "name": "fn_823164A0",
+   "fid": 116971,
+   "size": 80,
+   "src_sha256": "68dc0b1babd513c79b4b03ae4fbe98f0e7e6fc2f59cef7d462d3f3dad7a84943",
+   "orig_sha256": "b5fd006814afd2337e3bff603e00ddfe12e834bdef4c6ffd54c1b04dc84772c9",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_823164A0",
+    "ok": 845,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 0,
+    "calls": 166,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 279,
+    "edge": 5,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 419,
+    "nr_ok": 419,
+    "hit_ok": 0,
+    "nr_fp": 105542,
+    "nr_nan": 46981,
+    "first": ""
+   },
+   "cov_sites": [
+    1,
+    1
+   ],
+   "cov_blocks": [
+    4,
+    4
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "killed",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "2dfe75ba1479650b61bfe25a17b83c8a54d46b7f39692c31499601a9a35ffb61",
+   "gated_body_sha256": "d27e8508c8443839026d79c0fe077ecc30ebb6abaeef44317f9ba6c91ac68061",
+   "guest_names": {
+    "records": [
+     "Unk_820EACD0",
+     "Unk_823164A0",
+     "Unk_823164A0_2"
     ],
     "members": [
      "unk1c",
@@ -43532,6 +45167,84 @@
     "fnan_sites": []
    }
   },
+  "8233F590": {
+   "name": "fn_8233F590",
+   "fid": 117904,
+   "size": 76,
+   "src_sha256": "28c049b580ef27e43592fb9ceaa82c00253743f2cf0860e8d0d3105c4e1c964e",
+   "orig_sha256": "351d16076a0dabe5df6b21c50c0bda77660d152d2336fc961f6638fdf2de09c1",
+   "lane_mode": "laneB2s",
+   "layout": "derived",
+   "witness": {
+    "name": "fn_8233F590#0",
+    "ok": 902,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 270,
+    "calls": 1804,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 302,
+    "edge": 62,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 469,
+    "nr_ok": 469,
+    "hit_ok": 0,
+    "nr_fp": 82656,
+    "nr_nan": 36942,
+    "first": ""
+   },
+   "cov_sites": [
+    2,
+    2
+   ],
+   "cov_blocks": [
+    1,
+    1
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "n/a",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "1ec43004d21e6676e999dd8828ae50a996ab0532d20dc7a7e6419f6c0640deff",
+   "gated_body_sha256": "491efa00c6e167045ba64aae4de4df024565191ece6a5afd59bcf3695f8d7b27",
+   "guest_names": {
+    "records": [
+     "S"
+    ],
+    "members": [
+     "a",
+     "b",
+     "h",
+     "x",
+     "y"
+    ]
+   }
+  },
   "82340870": {
    "name": "fn_82340870",
    "fid": 117954,
@@ -45440,6 +47153,76 @@
      "unkE3",
      "vtable"
     ]
+   }
+  },
+  "823693D0": {
+   "name": "fn_823693D0",
+   "fid": 118836,
+   "size": 268,
+   "src_sha256": "f343918256569282bf627c3fa7e56aac7b9e01f8bef15493709797825ab03060",
+   "orig_sha256": "e3f505691269da1221ce6ec5ff9bddd1ff6d973f67e0c86b22adbe58fed3aa25",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_823693D0#0",
+    "ok": 954,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 81,
+    "arghi": 53,
+    "calls": 1920,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 325,
+    "edge": 114,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 467,
+    "nr_ok": 467,
+    "hit_ok": 0,
+    "nr_fp": 210545,
+    "nr_nan": 93120,
+    "first": ""
+   },
+   "cov_sites": [
+    6,
+    6
+   ],
+   "cov_blocks": [
+    7,
+    7
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "5de91dd5c82ee02475a8aebfc740bccbc02b01f31cfc0052a0414e64e981503b",
+   "gated_body_sha256": "5de91dd5c82ee02475a8aebfc740bccbc02b01f31cfc0052a0414e64e981503b",
+   "guest_names": {
+    "records": [],
+    "members": []
    }
   },
   "823696C0": {
@@ -49400,69 +51183,79 @@
    "name": "fn_82388430",
    "fid": 119708,
    "size": 160,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": null,
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 0,
-    "vmx": false
-   },
-   "src_sha256": "3588b411e8b3b3b2174d0ddb5c41112e5b6528c1b305112052f1bbf8c43e7078",
+   "src_sha256": "2b1fed5a44720ac6d84e192ebda0a00f5a57b730a16505bba1030dafc7ddd108",
    "orig_sha256": "17e6a371a8f9d55f9ee5719f0caa4a80c6d5ea6af6b2a0ae286f2a33379d3b8a",
-   "harness": {
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
     "name": "fn_82388430",
-    "ok": 851,
+    "ok": 846,
     "fail": 0,
-    "r3hi": 81,
+    "r3hi": 96,
     "lrdiff": 0,
-    "arghi": 110,
-    "calls": 2093,
+    "arghi": 114,
+    "calls": 2068,
     "skip_runaway": 0,
     "skip_timeout": 0,
     "skip_crash": 0,
     "skip_fpe": 0,
-    "ftz_trials": 295,
-    "edge": 11,
+    "ftz_trials": 294,
+    "edge": 6,
     "naneq": 0,
     "forced_trials": 0,
     "fcmp_forced": 0,
     "fcmp_count_diff": 0,
-    "nr_trials": 454,
-    "nr_ok": 454,
+    "nr_trials": 451,
+    "nr_ok": 451,
     "hit_ok": 0,
-    "nr_fp": 189967,
-    "nr_nan": 84223,
+    "nr_fp": 189140,
+    "nr_nan": 83776,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     3,
-     3
-    ],
-    "cov_sites": [
-     3,
-     3
-    ]
-   },
+   "cov_sites": [
+    3,
+    3
+   ],
+   "cov_blocks": [
+    3,
+    3
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "killed",
      "ret": "killed",
      "lit": "killed",
-     "fld": "n/a",
+     "fld": "killed",
      "ind": "n/a",
      "stk": "n/a",
-     "lanea": "killed",
+     "lanea": "n/a",
      "varg": "n/a",
      "fret": "n/a",
      "fcall": "n/a",
      "ffuse": "n/a"
     },
     "fnan": "n/a",
-    "fnan_sites": []
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "543df812878271fc577fd8fa4a7e2d4832a942496708a6862787b101695f4acc",
+   "gated_body_sha256": "ce12f2ffdc0612b540f18ea7c506e176eb0ba722682108751bf2dc9aac68e25d",
+   "guest_names": {
+    "records": [
+     "Unk_82388430"
+    ],
+    "members": [
+     "unk10",
+     "unk14",
+     "unk18",
+     "unk1C",
+     "unk20",
+     "vtable"
+    ]
    }
   },
   "82388D98": {
@@ -52496,6 +54289,100 @@
     ]
    }
   },
+  "82398EB0": {
+   "name": "fn_82398EB0",
+   "fid": 120137,
+   "size": 260,
+   "src_sha256": "329bbe3f8469d2337009a32146046c5c5c67614eb619f2e2810c589a101197c2",
+   "orig_sha256": "dba1df7d726035e720e829c03daa07ed57af20673d37ef49f3302466bd16325b",
+   "lane_mode": "laneB2s",
+   "layout": "derived",
+   "witness": {
+    "name": "fn_82398EB0#0",
+    "ok": 884,
+    "fail": 0,
+    "r3hi": 31,
+    "lrdiff": 0,
+    "arghi": 69,
+    "calls": 2744,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 283,
+    "edge": 44,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 435,
+    "nr_ok": 435,
+    "hit_ok": 0,
+    "nr_fp": 204098,
+    "nr_nan": 90102,
+    "first": ""
+   },
+   "cov_sites": [
+    5,
+    5
+   ],
+   "cov_blocks": [
+    4,
+    4
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "a479343e8bd0bb8a7d355b832ec4a6c8bfd0420b5882aa604f730b21c44399dd",
+   "gated_body_sha256": "72387250a16645bd3a4abdb866061e423ba322c2f94bec1263a17249f7f12fb0",
+   "guest_names": {
+    "records": [
+     "Ctx",
+     "Obj",
+     "Range",
+     "VTable",
+     "Value"
+    ],
+    "members": [
+     "Get",
+     "apply",
+     "asFloat",
+     "bytes",
+     "count",
+     "f",
+     "flag39",
+     "flags",
+     "i",
+     "key",
+     "kind",
+     "param",
+     "range",
+     "release",
+     "reserved8",
+     "reservedC",
+     "vtable"
+    ]
+   }
+  },
   "82399900": {
    "name": "fn_82399900",
    "fid": 120155,
@@ -54474,6 +56361,93 @@
     "fnan_sites": []
    }
   },
+  "823B33D8": {
+   "name": "fn_823B33D8",
+   "fid": 120832,
+   "size": 260,
+   "src_sha256": "9fb7809d5c360ed8f1134bb74d2fee1cbe29777f41ee33f5bff637a50736f633",
+   "orig_sha256": "cdb8457fda2d807e1c4e2b455ae143be16708cb7c3e1d4c3429e937350f6793a",
+   "lane_mode": "laneB2s",
+   "layout": "derived",
+   "witness": {
+    "name": "fn_823B33D8#0",
+    "ok": 850,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 2,
+    "calls": 898,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 310,
+    "edge": 10,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 408,
+    "nr_ok": 408,
+    "hit_ok": 0,
+    "nr_fp": 149601,
+    "nr_nan": 66363,
+    "first": ""
+   },
+   "cov_sites": [
+    3,
+    3
+   ],
+   "cov_blocks": [
+    3,
+    3
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "killed",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "59c46fdb1f9510be48644724479a1838dadbefa3469f0361ad24a0e9f517d663",
+   "gated_body_sha256": "c08a1f8c29c61a12a273d9554b6aa67624a26ebfc5abd8c6e6e6b4be606706bf",
+   "guest_names": {
+    "records": [
+     "Callback",
+     "Desc",
+     "Object",
+     "Pair"
+    ],
+    "members": [
+     "a",
+     "b",
+     "cb",
+     "count",
+     "enabled",
+     "flags",
+     "handle",
+     "pair",
+     "volume",
+     "vtable",
+     "zero"
+    ]
+   }
+  },
   "823BDBE8": {
    "name": "fn_823BDBE8",
    "fid": 121154,
@@ -54691,21 +56665,13 @@
    "name": "fn_823CD530",
    "fid": 121408,
    "size": 48,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": "fallback",
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 0,
-    "vmx": false
-   },
-   "src_sha256": "82dbc0317340eee7f0b9e78f0a9c278dcf9ea78da9e0263e7b7e65f7410ea5bf",
+   "src_sha256": "2f55c942d8dca5092e3c49f889dbc72bae4c4006c0e4a9958df770c22cb47c7b",
    "orig_sha256": "4f074840ee5bcb8dda92a54b6e8e6d1e4d56533a5ef5319ffa38dc39b9ab7d16",
-   "harness": {
+   "lane_mode": "laneB2s",
+   "layout": "fallback",
+   "witness": {
     "name": "fn_823CD530#0",
-    "ok": 842,
+    "ok": 841,
     "fail": 0,
     "r3hi": 0,
     "lrdiff": 0,
@@ -54716,7 +56682,7 @@
     "skip_crash": 0,
     "skip_fpe": 0,
     "ftz_trials": 290,
-    "edge": 2,
+    "edge": 1,
     "naneq": 0,
     "forced_trials": 0,
     "fcmp_forced": 0,
@@ -54724,25 +56690,26 @@
     "nr_trials": 410,
     "nr_ok": 410,
     "hit_ok": 0,
-    "nr_fp": 98972,
-    "nr_nan": 43858,
+    "nr_fp": 99021,
+    "nr_nan": 43900,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     1,
-     1
-    ],
-    "cov_sites": [
-     0,
-     0
-    ]
-   },
+   "cov_sites": [
+    0,
+    0
+   ],
+   "cov_blocks": [
+    1,
+    1
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "n/a",
      "ret": "killed",
-     "lit": "killed",
+     "lit": "n/a",
      "fld": "killed",
      "ind": "n/a",
      "stk": "n/a",
@@ -54753,7 +56720,22 @@
      "ffuse": "n/a"
     },
     "fnan": "n/a",
-    "fnan_sites": []
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "8887a39ad2387b2481512d383f04819531b009dd868e4fda6852a39b1e41c695",
+   "gated_body_sha256": "25a85550df6d423809a48c4fa989d4bca995f138e7d138868f609fd59d39c453",
+   "guest_names": {
+    "records": [
+     "Unk_823CD530",
+     "Unk_823CD530_bits"
+    ],
+    "members": [
+     "field_00",
+     "unk00",
+     "unk296E"
+    ]
    }
   },
   "823CDD28": {
@@ -54901,23 +56883,15 @@
    "name": "fn_823CE370",
    "fid": 121519,
    "size": 16,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": "fallback",
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 0,
-    "vmx": false
-   },
-   "src_sha256": "9ac84b0b7508b30be18b54c3d88099397ea02711ef07574f7cf96cce0cfc5832",
+   "src_sha256": "92d08b67e90df7653c1d094975bbc7fbb48ea2e4369acdc94a04859b48045bda",
    "orig_sha256": "3909eecf629be92985c6b63bbfce73dbc317ec5825d7e674cfec2ecaf531adda",
-   "harness": {
+   "lane_mode": "laneB2s",
+   "layout": "fallback",
+   "witness": {
     "name": "fn_823CE370#0",
-    "ok": 841,
+    "ok": 840,
     "fail": 0,
-    "r3hi": 129,
+    "r3hi": 122,
     "lrdiff": 0,
     "arghi": 0,
     "calls": 0,
@@ -54926,7 +56900,7 @@
     "skip_crash": 0,
     "skip_fpe": 0,
     "ftz_trials": 287,
-    "edge": 1,
+    "edge": 0,
     "naneq": 0,
     "forced_trials": 0,
     "fcmp_forced": 0,
@@ -54934,25 +56908,26 @@
     "nr_trials": 404,
     "nr_ok": 404,
     "hit_ok": 0,
-    "nr_fp": 72315,
-    "nr_nan": 32216,
+    "nr_fp": 72400,
+    "nr_nan": 32121,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     1,
-     1
-    ],
-    "cov_sites": [
-     0,
-     0
-    ]
-   },
+   "cov_sites": [
+    0,
+    0
+   ],
+   "cov_blocks": [
+    1,
+    1
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "n/a",
      "ret": "killed",
-     "lit": "killed",
+     "lit": "n/a",
      "fld": "killed",
      "ind": "n/a",
      "stk": "n/a",
@@ -54963,7 +56938,21 @@
      "ffuse": "n/a"
     },
     "fnan": "n/a",
-    "fnan_sites": []
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "4557226912cf987ec0b14cde900f4da7211eb73309fd52c4d4829be19f7eeb81",
+   "gated_body_sha256": "f9dc33661a00281be36dc863dcf31ad6177d8df13f4a8f77d8f52a78f8ab06aa",
+   "guest_names": {
+    "records": [
+     "Unk_823CE370"
+    ],
+    "members": [
+     "f",
+     "i",
+     "unk2980"
+    ]
    }
   },
   "823CE380": {
@@ -55035,23 +57024,15 @@
    "name": "fn_823CE3A8",
    "fid": 121521,
    "size": 16,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": "fallback",
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 0,
-    "vmx": false
-   },
-   "src_sha256": "2efb92a11158d075447bf641e370b2acf8d076d6b99b295ba07355149b1a509c",
+   "src_sha256": "90265dcb0c1b3e039007e6ef681ecf1d19cd2e2dbdae09e00bc22af2a061b1e9",
    "orig_sha256": "d5e0b0a7a880b3bcd52ff9582b691f22f3c2c55e236ff53949a98e4d32abb0d5",
-   "harness": {
+   "lane_mode": "laneB2s",
+   "layout": "fallback",
+   "witness": {
     "name": "fn_823CE3A8#0",
-    "ok": 841,
+    "ok": 840,
     "fail": 0,
-    "r3hi": 145,
+    "r3hi": 135,
     "lrdiff": 0,
     "arghi": 0,
     "calls": 0,
@@ -55060,33 +57041,34 @@
     "skip_crash": 0,
     "skip_fpe": 0,
     "ftz_trials": 286,
-    "edge": 1,
+    "edge": 0,
     "naneq": 0,
     "forced_trials": 0,
     "fcmp_forced": 0,
     "fcmp_count_diff": 0,
-    "nr_trials": 428,
-    "nr_ok": 428,
+    "nr_trials": 427,
+    "nr_ok": 427,
     "hit_ok": 0,
-    "nr_fp": 72903,
-    "nr_nan": 32205,
+    "nr_fp": 72910,
+    "nr_nan": 32155,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     1,
-     1
-    ],
-    "cov_sites": [
-     0,
-     0
-    ]
-   },
+   "cov_sites": [
+    0,
+    0
+   ],
+   "cov_blocks": [
+    1,
+    1
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "n/a",
      "ret": "killed",
-     "lit": "killed",
+     "lit": "n/a",
      "fld": "killed",
      "ind": "n/a",
      "stk": "n/a",
@@ -55097,7 +57079,21 @@
      "ffuse": "n/a"
     },
     "fnan": "n/a",
-    "fnan_sites": []
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "4045ad6302cf85bbd83dd2a193eb738e991f0f542569997aba843b7afd334aaf",
+   "gated_body_sha256": "cca201b2f172d83391a516033cf13ebc85edbb0cc514964bc50e02cc59e2a062",
+   "guest_names": {
+    "records": [
+     "Unk_823CE3A8"
+    ],
+    "members": [
+     "f",
+     "i",
+     "unk297c"
+    ]
    }
   },
   "823CE4D8": {
@@ -55655,59 +57651,52 @@
    "name": "fn_824C8E40",
    "fid": 124189,
    "size": 56,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": null,
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 0,
-    "vmx": false
-   },
-   "src_sha256": "7c4c0c10e581d5ed356ac8d165155594f2cca2a091419e3ac493284321e44ddc",
+   "src_sha256": "1ed839846ca6cb41a82dd8e8f763025a22e1eb1ea914e193159183226825ceed",
    "orig_sha256": "90096f82b975d867f4bd54c710188de9bffee2c66e40df3cda96164b0e2d3bdf",
-   "harness": {
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
     "name": "fn_824C8E40#0",
-    "ok": 870,
+    "ok": 862,
     "fail": 0,
-    "r3hi": 80,
+    "r3hi": 100,
     "lrdiff": 0,
     "arghi": 0,
-    "calls": 870,
+    "calls": 862,
     "skip_runaway": 0,
     "skip_timeout": 0,
     "skip_crash": 0,
     "skip_fpe": 0,
-    "ftz_trials": 280,
-    "edge": 30,
-    "naneq": 32,
+    "ftz_trials": 277,
+    "edge": 22,
+    "naneq": 31,
     "forced_trials": 0,
     "fcmp_forced": 0,
     "fcmp_count_diff": 0,
-    "nr_trials": 449,
-    "nr_ok": 449,
+    "nr_trials": 446,
+    "nr_ok": 446,
     "hit_ok": 0,
-    "nr_fp": 109008,
-    "nr_nan": 48320,
+    "nr_fp": 105921,
+    "nr_nan": 46945,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     3,
-     3
-    ],
-    "cov_sites": [
-     1,
-     1
-    ]
-   },
+   "cov_sites": [
+    1,
+    1
+   ],
+   "cov_blocks": [
+    3,
+    3
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "killed",
      "ret": "killed",
      "lit": "killed",
-     "fld": "n/a",
+     "fld": "killed",
      "ind": "n/a",
      "stk": "n/a",
      "lanea": "n/a",
@@ -55717,7 +57706,21 @@
      "ffuse": "n/a"
     },
     "fnan": "n/a",
-    "fnan_sites": []
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "408b61ddb82d4c86f9418a164b97354a326b15961d8aa7ab1e30c7df50847136",
+   "gated_body_sha256": "e2271afd31dcb8cf8f3ac34ebda12a1c7f8c3477cdca05bed35bffa5757cd505",
+   "guest_names": {
+    "records": [
+     "Unk_824C8E40"
+    ],
+    "members": [
+     "unk34",
+     "unk38",
+     "unk3c"
+    ]
    }
   },
   "824C9388": {
@@ -56852,19 +58855,11 @@
    "name": "fn_8250EC08",
    "fid": 125327,
    "size": 76,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": "fallback",
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 0,
-    "vmx": false
-   },
-   "src_sha256": "dffa43e7b9fa8a0c7d1d122e324b099e1f247c581977364f6c774e81811d34bd",
+   "src_sha256": "b95563ecc00502fdd3de056f60f7fca2f91658c9bd191d7f342df712c14ca11d",
    "orig_sha256": "b87dba32fe0b0f67890bf9c59c29386bba7793307db94755a89b0f19ea5b5c0e",
-   "harness": {
+   "lane_mode": "laneB2s",
+   "layout": "fallback",
+   "witness": {
     "name": "fn_8250EC08#0",
     "ok": 848,
     "fail": 0,
@@ -56889,17 +58884,18 @@
     "nr_nan": 51366,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     3,
-     3
-    ],
-    "cov_sites": [
-     0,
-     0
-    ]
-   },
+   "cov_sites": [
+    0,
+    0
+   ],
+   "cov_blocks": [
+    3,
+    3
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "n/a",
      "ret": "n/a",
@@ -56914,7 +58910,20 @@
      "ffuse": "n/a"
     },
     "fnan": "n/a",
-    "fnan_sites": []
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "6ddbeb921fbea990012a469903efee14108c192ac1846e5284aa9aba6b65c9ae",
+   "gated_body_sha256": "636291fb00774db872276bc525cffe2d22370f3caafdfca7114572624903233c",
+   "guest_names": {
+    "records": [
+     "Unk_8250EC08"
+    ],
+    "members": [
+     "field_00",
+     "unk00"
+    ]
    }
   },
   "8251EA98": {
@@ -58243,6 +60252,87 @@
    "u64_repair": null,
    "body_sha256": "b0eba79523f1ebf8582359417778c5584971a49af6dfba31b73ed58d390f4873"
   },
+  "82562A08": {
+   "name": "fn_82562A08",
+   "fid": 127250,
+   "size": 112,
+   "src_sha256": "c5c3d44c1433ec3674433116ce7e0efabb6ce15790897be5ce752830dbef9810",
+   "orig_sha256": "af77c21a47959b32ac222bb6f94c0dfa9f1a7312dc33f282739818eb7412616d",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_82562A08",
+    "ok": 901,
+    "fail": 0,
+    "r3hi": 39,
+    "lrdiff": 0,
+    "arghi": 0,
+    "calls": 66,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 313,
+    "edge": 61,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 429,
+    "nr_ok": 429,
+    "hit_ok": 0,
+    "nr_fp": 87127,
+    "nr_nan": 38830,
+    "first": ""
+   },
+   "cov_sites": [
+    1,
+    1
+   ],
+   "cov_blocks": [
+    2,
+    2
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "n/a",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "n/a",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "ec9b050fb7b2c69cec81b793cc959821d4a43475a9d51387134c553545ccd6e7",
+   "gated_body_sha256": "6c13af34cb25c12f1df85076a4d64aa046a69bddc233f2832b90a094cb227521",
+   "guest_names": {
+    "records": [
+     "Unk_82562A08",
+     "Unk_82562A08_2"
+    ],
+    "members": [
+     "unk00",
+     "unk04",
+     "unk06",
+     "unk08",
+     "unk0C",
+     "unk10",
+     "unk14"
+    ]
+   }
+  },
   "82563938": {
    "name": "fn_82563938",
    "fid": 127273,
@@ -58456,6 +60546,84 @@
     },
     "fnan": "n/a",
     "fnan_sites": []
+   }
+  },
+  "8256A4C0": {
+   "name": "fn_8256A4C0",
+   "fid": 127383,
+   "size": 32,
+   "src_sha256": "9c6d911774f488b2b04ae1294153be00b0b2ddfa2f1e75363613562c35e73b99",
+   "orig_sha256": "ebcea792fc0d5eae4b628d9146b768ed1b7b1fd9a6e0a0aa9fa2d194b8dc89ed",
+   "lane_mode": "laneB2s",
+   "layout": "None/nan:ab",
+   "witness": {
+    "name": "fn_8256A4C0#2",
+    "ok": 849,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 0,
+    "calls": 0,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 298,
+    "edge": 9,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 434,
+    "nr_ok": 434,
+    "hit_ok": 0,
+    "nr_fp": 37632,
+    "nr_nan": 16516,
+    "first": ""
+   },
+   "cov_sites": [
+    0,
+    0
+   ],
+   "cov_blocks": [
+    1,
+    1
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "n/a",
+     "ret": "n/a",
+     "lit": "n/a",
+     "fld": "killed",
+     "ind": "n/a",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "79c5776b458cdcdc02ab4c02d6f1e9d0e489963f05805f4f5feb335d91e18b4c",
+   "gated_body_sha256": "fa0b67a583f4ce43e269d0e8110b57d6c28de90946a73caef59a8b3036d8c39b",
+   "guest_names": {
+    "records": [
+     "Unk_8256A4C0",
+     "__vector4"
+    ],
+    "members": [
+     "unk10",
+     "unk14",
+     "unk2C",
+     "unk3C"
+    ]
    }
   },
   "8256DD08": {
@@ -60802,6 +62970,102 @@
     ]
    }
   },
+  "82599F98": {
+   "name": "fn_82599F98",
+   "fid": 128367,
+   "size": 188,
+   "src_sha256": "3c27ce8d8bf1dd8f3f32d5f01b2a7bb993ce2c99943688ae4058c59a4b560e7d",
+   "orig_sha256": "8c5037f4d445356a388ab1bd0a6b086cefa6e111bcd9dd9c6d3b0735971e8095",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_82599F98#0",
+    "ok": 856,
+    "fail": 0,
+    "r3hi": 110,
+    "lrdiff": 0,
+    "arghi": 31,
+    "calls": 1296,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 271,
+    "edge": 16,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 370,
+    "nr_ok": 370,
+    "hit_ok": 0,
+    "nr_fp": 196916,
+    "nr_nan": 87045,
+    "first": ""
+   },
+   "cov_sites": [
+    4,
+    4
+   ],
+   "cov_blocks": [
+    3,
+    3
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "pass",
+    "fnan_sites": [
+     {
+      "site": "sw_flt(",
+      "v": "killed",
+      "hit_ok": 39
+     },
+     {
+      "site": "sw_flt(",
+      "v": "killed",
+      "hit_ok": 0
+     }
+    ],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "e26335b6daccfb1a4e0a092b9e4c84d62f3d649775cfa3b93a30b061c9857dbb",
+   "gated_body_sha256": "d23f0a4b9a5abbb759e4150a3f92693ad93a98b5cc6d83dd32e752ecfd56a073",
+   "guest_names": {
+    "records": [
+     "Unk_82599F98",
+     "Unk_82599F98_2",
+     "Unk_82599F98_3",
+     "Unk_82599F98_4",
+     "Unk_82599F98_5",
+     "Unk_82599F98_6"
+    ],
+    "members": [
+     "unk00",
+     "unk04",
+     "unk06",
+     "unk08",
+     "unk10",
+     "unk2c",
+     "vtable"
+    ]
+   }
+  },
   "8259D358": {
    "name": "fn_8259D358",
    "fid": 128429,
@@ -61089,6 +63353,83 @@
      "unk00",
      "unk04",
      "unk08"
+    ]
+   }
+  },
+  "8259FA00": {
+   "name": "fn_8259FA00",
+   "fid": 128473,
+   "size": 140,
+   "src_sha256": "622c8be04e127a7945f829fc30e1cf1185ad5ba1fe950428e3da93cacdecf7b3",
+   "orig_sha256": "a2eb11547f4e79c14cce8ef36d233a8294c506b5d9ae18afc8c2b3aa72947cfb",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_8259FA00",
+    "ok": 862,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 728,
+    "arghi": 0,
+    "calls": 1590,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 300,
+    "edge": 22,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 441,
+    "nr_ok": 441,
+    "hit_ok": 0,
+    "nr_fp": 222539,
+    "nr_nan": 97765,
+    "first": ""
+   },
+   "cov_sites": [
+    2,
+    2
+   ],
+   "cov_blocks": [
+    2,
+    2
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "killed",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "fcb94077d8d7d3e9d345668df35aea627358afe910556d56fb877c222f80071e",
+   "gated_body_sha256": "89fc4eca8beccd68f5bc9e2c25707d05aa4b9e4e530bbf69b152dd7048639cb9",
+   "guest_names": {
+    "records": [
+     "Unk_8259FA00",
+     "Unk_8259FA00_2"
+    ],
+    "members": [
+     "unk0C",
+     "unk10",
+     "vtable"
     ]
    }
   },
@@ -62844,21 +65185,13 @@
    "name": "fn_825BFFA8",
    "fid": 129258,
    "size": 32,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": null,
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 0,
-    "vmx": false
-   },
-   "src_sha256": "778f923f68333b782e08d10d2329bd12d0f0a0dc3be5b994b6e91f1c28a411f8",
+   "src_sha256": "387bd383b963ad78d7b9cf8e416ef0e9cab1176afbfc137940ec16e4d93c36be",
    "orig_sha256": "98d3a2ee8a23e83a7e2c628f9052aac91c6b7b205e7243ba0dbe137cc18b67ef",
-   "harness": {
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
     "name": "fn_825BFFA8",
-    "ok": 844,
+    "ok": 842,
     "fail": 0,
     "r3hi": 0,
     "lrdiff": 0,
@@ -62868,35 +65201,36 @@
     "skip_timeout": 0,
     "skip_crash": 0,
     "skip_fpe": 0,
-    "ftz_trials": 290,
-    "edge": 4,
+    "ftz_trials": 289,
+    "edge": 2,
     "naneq": 0,
     "forced_trials": 0,
     "fcmp_forced": 0,
     "fcmp_count_diff": 0,
-    "nr_trials": 425,
-    "nr_ok": 425,
+    "nr_trials": 424,
+    "nr_ok": 424,
     "hit_ok": 0,
-    "nr_fp": 38466,
-    "nr_nan": 16833,
+    "nr_fp": 37704,
+    "nr_nan": 16496,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     2,
-     2
-    ],
-    "cov_sites": [
-     0,
-     0
-    ]
-   },
+   "cov_sites": [
+    0,
+    0
+   ],
+   "cov_blocks": [
+    2,
+    2
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "n/a",
      "ret": "killed",
      "lit": "killed",
-     "fld": "n/a",
+     "fld": "killed",
      "ind": "n/a",
      "stk": "n/a",
      "lanea": "n/a",
@@ -62906,28 +65240,33 @@
      "ffuse": "n/a"
     },
     "fnan": "n/a",
-    "fnan_sites": []
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "c07f32afa618ad1e479c0e99438419e1577ee20714e877085b47d5ab1d70db43",
+   "gated_body_sha256": "235316a387f6da5af10c37c428c4facd8ef5335f0325c8f43de9b1b3f27ff5fc",
+   "guest_names": {
+    "records": [
+     "Unk_825BFFA8"
+    ],
+    "members": [
+     "unk14",
+     "unk20"
+    ]
    }
   },
   "825BFFC8": {
    "name": "fn_825BFFC8",
    "fid": 129259,
    "size": 32,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": null,
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 0,
-    "vmx": false
-   },
-   "src_sha256": "da355a2e574ef95ac96ca5436d9b9c84b1a737fc4d0bfa24b2511f69b9aff467",
+   "src_sha256": "4fde9d702e94e04e61d9e757b2165492059f5fc138e0cbe0530b6fa985510aee",
    "orig_sha256": "49e2342fba66371de8ec789d9eb279af68ea7b3c1ce06f09c0e020fc256068b9",
-   "harness": {
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
     "name": "fn_825BFFC8",
-    "ok": 844,
+    "ok": 842,
     "fail": 0,
     "r3hi": 0,
     "lrdiff": 0,
@@ -62937,35 +65276,36 @@
     "skip_timeout": 0,
     "skip_crash": 0,
     "skip_fpe": 0,
-    "ftz_trials": 281,
-    "edge": 4,
+    "ftz_trials": 280,
+    "edge": 2,
     "naneq": 0,
     "forced_trials": 0,
     "fcmp_forced": 0,
     "fcmp_count_diff": 0,
-    "nr_trials": 442,
-    "nr_ok": 442,
+    "nr_trials": 441,
+    "nr_ok": 441,
     "hit_ok": 0,
-    "nr_fp": 36452,
-    "nr_nan": 16334,
+    "nr_fp": 35696,
+    "nr_nan": 16014,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     2,
-     2
-    ],
-    "cov_sites": [
-     0,
-     0
-    ]
-   },
+   "cov_sites": [
+    0,
+    0
+   ],
+   "cov_blocks": [
+    2,
+    2
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "n/a",
      "ret": "killed",
      "lit": "killed",
-     "fld": "n/a",
+     "fld": "killed",
      "ind": "n/a",
      "stk": "n/a",
      "lanea": "n/a",
@@ -62975,7 +65315,20 @@
      "ffuse": "n/a"
     },
     "fnan": "n/a",
-    "fnan_sites": []
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "4caaa08b08ad63d4381826710fd3bd129c1543f280a42c4a911272493863f215",
+   "gated_body_sha256": "24c82c3b3b4df6e7170fa9cf92fa8d6c5a7eb9ea41eda44b8f8fb90a3c94b86e",
+   "guest_names": {
+    "records": [
+     "Unk_825BFFC8"
+    ],
+    "members": [
+     "unk14",
+     "unk18"
+    ]
    }
   },
   "825C0118": {
@@ -63340,21 +65693,13 @@
    "name": "fn_825E0600",
    "fid": 129725,
    "size": 44,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": null,
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 2,
-    "vmx": false
-   },
-   "src_sha256": "20a58cba88e0a954d60cef2fd3648646de73e6796a824696b00a5fdf31f6500c",
+   "src_sha256": "2f2033c77ddcf548e031a215aa200178ffcdd4524290c29e98570e4ee06e635c",
    "orig_sha256": "a7a1a07227a337d100c4997a8d393b477a55fe70fb781b9953f47402b01c338b",
-   "harness": {
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
     "name": "fn_825E0600#0",
-    "ok": 852,
+    "ok": 840,
     "fail": 0,
     "r3hi": 0,
     "lrdiff": 0,
@@ -63364,35 +65709,36 @@
     "skip_timeout": 0,
     "skip_crash": 0,
     "skip_fpe": 0,
-    "ftz_trials": 303,
-    "edge": 12,
-    "naneq": 198,
+    "ftz_trials": 300,
+    "edge": 0,
+    "naneq": 234,
     "forced_trials": 0,
     "fcmp_forced": 0,
     "fcmp_count_diff": 0,
-    "nr_trials": 421,
-    "nr_ok": 421,
+    "nr_trials": 417,
+    "nr_ok": 417,
     "hit_ok": 0,
-    "nr_fp": 69260,
-    "nr_nan": 30781,
+    "nr_fp": 69279,
+    "nr_nan": 30822,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     1,
-     1
-    ],
-    "cov_sites": [
-     0,
-     0
-    ]
-   },
+   "cov_sites": [
+    0,
+    0
+   ],
+   "cov_blocks": [
+    1,
+    1
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "n/a",
      "ret": "n/a",
-     "lit": "killed",
-     "fld": "n/a",
+     "lit": "n/a",
+     "fld": "killed",
      "ind": "n/a",
      "stk": "n/a",
      "lanea": "n/a",
@@ -63413,6 +65759,26 @@
       "v": "killed",
       "hit_ok": 0
      }
+    ],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "3ea277575f54ebe8ec41d7fbf8c04945d116ed74e105f3f75287793bf6adc173",
+   "gated_body_sha256": "491888306495eff4c93012f06d739e0adda5a6bd089615a489b68d446ef1c613",
+   "guest_names": {
+    "records": [
+     "Unk_825E0600",
+     "Unk_825E0600_2",
+     "__vector4"
+    ],
+    "members": [
+     "unk00",
+     "unk14",
+     "unk28",
+     "unkC0",
+     "unkC4",
+     "unkC8",
+     "vector4_f32"
     ]
    }
   },
@@ -64676,6 +67042,98 @@
     "fnan_sites": []
    }
   },
+  "825E7398": {
+   "name": "fn_825E7398",
+   "fid": 129928,
+   "size": 268,
+   "src_sha256": "9035867b27f4f3059cd1fe0ef6ac7b4a844f3c712527a53ccd3ec55dfa5c3a6e",
+   "orig_sha256": "a994578eac2e496dba184b8a522e0bbf48700bd560335fbb1dec23f7aa7b06ef",
+   "lane_mode": "laneB2s",
+   "layout": "derived",
+   "witness": {
+    "name": "fn_825E7398#1",
+    "ok": 872,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 0,
+    "calls": 1257,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 304,
+    "edge": 32,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 445,
+    "nr_ok": 445,
+    "hit_ok": 0,
+    "nr_fp": 217721,
+    "nr_nan": 97245,
+    "first": ""
+   },
+   "cov_sites": [
+    4,
+    4
+   ],
+   "cov_blocks": [
+    7,
+    7
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "n/a",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "394aca0b33fdaae1b1921496012f7fafc77a539d9cc1c30e9ed7aee8b2e1252c",
+   "gated_body_sha256": "e2db40fb4333a0c7fdc0b62a52f890237f9cfd94ed39e9a6d4174bca76b82d10",
+   "guest_names": {
+    "records": [
+     "A",
+     "C",
+     "L1",
+     "L2",
+     "O",
+     "S"
+    ],
+    "members": [
+     "a",
+     "c",
+     "d",
+     "f20",
+     "flags",
+     "h24",
+     "idx",
+     "p0",
+     "p12",
+     "p16",
+     "p20",
+     "p4",
+     "p8",
+     "tab"
+    ]
+   }
+  },
   "825E96A8": {
    "name": "fn_825E96A8",
    "fid": 129973,
@@ -64743,6 +67201,87 @@
     },
     "fnan": "n/a",
     "fnan_sites": []
+   }
+  },
+  "825EA768": {
+   "name": "fn_825EA768",
+   "fid": 130000,
+   "size": 228,
+   "src_sha256": "55298c367a1073b1ad094b14830cb47813f0bcd9b809699264437febc291c393",
+   "orig_sha256": "a85a9c17ec38595e0b07b5856d736eb0a4d343953b8ad3103fd824d81e939188",
+   "lane_mode": "laneB2s",
+   "layout": "derived",
+   "witness": {
+    "name": "fn_825EA768#0",
+    "ok": 856,
+    "fail": 0,
+    "r3hi": 24,
+    "lrdiff": 445,
+    "arghi": 10,
+    "calls": 1301,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 274,
+    "edge": 16,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 419,
+    "nr_ok": 419,
+    "hit_ok": 0,
+    "nr_fp": 226599,
+    "nr_nan": 100627,
+    "first": ""
+   },
+   "cov_sites": [
+    2,
+    2
+   ],
+   "cov_blocks": [
+    5,
+    5
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "n/a",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "killed",
+     "ffuse": "n/a"
+    },
+    "fnan": "pass",
+    "fnan_sites": [
+     {
+      "site": "sw_flt(",
+      "v": "killed",
+      "hit_ok": 3
+     },
+     {
+      "site": "sw_flt(",
+      "v": "killed",
+      "hit_ok": 0
+     }
+    ],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "88d4d33bc192ae1e1d5966a92ac52aff878c3d76574fc02684606c478ea58059",
+   "gated_body_sha256": "88d4d33bc192ae1e1d5966a92ac52aff878c3d76574fc02684606c478ea58059",
+   "guest_names": {
+    "records": [],
+    "members": []
    }
   },
   "825EC150": {
@@ -67557,6 +70096,82 @@
     "fnan_sites": []
    }
   },
+  "8263F2F0": {
+   "name": "fn_8263F2F0",
+   "fid": 131299,
+   "size": 112,
+   "src_sha256": "d7ca7dd4e580289cd23800b35c2bd49d1748398c8ce9660a603a14b0e61be49c",
+   "orig_sha256": "73b8add23039abf130fc286e7993def1d3d95ddaa3629d88049a869f82d8efca",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_8263F2F0#0",
+    "ok": 873,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 0,
+    "calls": 477,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 273,
+    "edge": 33,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 455,
+    "nr_ok": 455,
+    "hit_ok": 0,
+    "nr_fp": 219176,
+    "nr_nan": 96559,
+    "first": ""
+   },
+   "cov_sites": [
+    1,
+    1
+   ],
+   "cov_blocks": [
+    3,
+    3
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "n/a",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "pass",
+    "fnan_sites": [
+     {
+      "site": "sw_flt(",
+      "v": "killed",
+      "hit_ok": 0
+     }
+    ],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "d66977dcc268ba91cc812faadc8f0958e9ebbca01e305a12811abb45205ec7a1",
+   "gated_body_sha256": "d66977dcc268ba91cc812faadc8f0958e9ebbca01e305a12811abb45205ec7a1",
+   "guest_names": {
+    "records": [],
+    "members": []
+   }
+  },
   "82647A18": {
    "name": "fn_82647A18",
    "fid": 131612,
@@ -69418,6 +72033,93 @@
    "u64_repair": null,
    "body_sha256": "3ab87bb75ce5d27ca093d9f9f29303b2b0763c0af062611929c087b1fe933a6c"
   },
+  "8265D750": {
+   "name": "fn_8265D750",
+   "fid": 131930,
+   "size": 240,
+   "src_sha256": "e5a1f8f7f7728d77605bf82831cebd3480aa1d4ffecfe5c910c3d3a20009c403",
+   "orig_sha256": "d2be604b27ab049fe6c607f69ef02cc7488a3079a6dc6b4ab444bf260ca7853c",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_8265D750#0",
+    "ok": 848,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 0,
+    "arghi": 8,
+    "calls": 1309,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 293,
+    "edge": 8,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 426,
+    "nr_ok": 426,
+    "hit_ok": 0,
+    "nr_fp": 139039,
+    "nr_nan": 61437,
+    "first": ""
+   },
+   "cov_sites": [
+    5,
+    5
+   ],
+   "cov_blocks": [
+    6,
+    6
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "killed",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "56e778868a915039ab4af2df91c6be5fca4a63b49328888c2b2265a68678c29b",
+   "gated_body_sha256": "e1e5eb3778a2e90e05fb73d22010dcfff5774e08580edaaa60e40b5e52697f43",
+   "guest_names": {
+    "records": [
+     "Unk_8265D750",
+     "Unk_8265D750_2",
+     "Unk_8265D750_3"
+    ],
+    "members": [
+     "unk04",
+     "unk08",
+     "unk0E",
+     "unk11",
+     "unk18",
+     "unk19",
+     "unk20",
+     "unk24",
+     "unk2C",
+     "unk40",
+     "unk44",
+     "vtable"
+    ]
+   }
+  },
   "8265DA08": {
    "name": "fn_8265DA08",
    "fid": 131935,
@@ -69625,6 +72327,88 @@
    "u64_repair": null,
    "body_sha256": "69f23d9d52a76403f9e093766d9027a09faa4298c3c64bbc909b9d1be7598623"
   },
+  "82669A30": {
+   "name": "fn_82669A30",
+   "fid": 131996,
+   "size": 284,
+   "src_sha256": "c216189c2be8f7725090ebb075db5004c3bd0c90a494b8bd33e576d2c31f0c09",
+   "orig_sha256": "46ff98071b3c9836e5a287df0e62af61443e8684463f0298e41f063b1f1e3f5f",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_82669A30#0",
+    "ok": 865,
+    "fail": 0,
+    "r3hi": 0,
+    "lrdiff": 11,
+    "arghi": 0,
+    "calls": 31,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 289,
+    "edge": 25,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 476,
+    "nr_ok": 476,
+    "hit_ok": 0,
+    "nr_fp": 157400,
+    "nr_nan": 69594,
+    "first": ""
+   },
+   "cov_sites": [
+    2,
+    2
+   ],
+   "cov_blocks": [
+    11,
+    11
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "n/a",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "n/a",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "killed",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "73146a64d38bd3e08ab14654f5719f5b02a3b16b4a11f71b62242afcf6b5e736",
+   "gated_body_sha256": "ad6877b0ba31a9fc26d6e9ace1cda227b2fbd05d6ad0c2077c3f2363e1ce66ef",
+   "guest_names": {
+    "records": [
+     "Unk_82669A30"
+    ],
+    "members": [
+     "unk04",
+     "unk08",
+     "unk0C",
+     "unk10",
+     "unk14",
+     "unk18",
+     "unk1C",
+     "unk20",
+     "unk64"
+    ]
+   }
+  },
   "8266AAE0": {
    "name": "fn_8266AAE0",
    "fid": 132006,
@@ -69784,6 +72568,86 @@
      "first",
      "index",
      "second"
+    ]
+   }
+  },
+  "8266B958": {
+   "name": "fn_8266B958",
+   "fid": 132017,
+   "size": 180,
+   "src_sha256": "fbe5d46bf02f8ebe566ab93ef04beb4f286068c4cb89b4f2940c33fd9c18bb85",
+   "orig_sha256": "87a7663e7e84de598b6605f59984d3edd6dd678284326276e84993c269bdff36",
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
+    "name": "fn_8266B958#0",
+    "ok": 875,
+    "fail": 0,
+    "r3hi": 3,
+    "lrdiff": 8,
+    "arghi": 3,
+    "calls": 40,
+    "skip_runaway": 0,
+    "skip_timeout": 0,
+    "skip_crash": 0,
+    "skip_fpe": 0,
+    "ftz_trials": 301,
+    "edge": 35,
+    "naneq": 0,
+    "forced_trials": 0,
+    "fcmp_forced": 0,
+    "fcmp_count_diff": 0,
+    "nr_trials": 442,
+    "nr_ok": 442,
+    "hit_ok": 0,
+    "nr_fp": 121742,
+    "nr_nan": 54074,
+    "first": ""
+   },
+   "cov_sites": [
+    2,
+    2
+   ],
+   "cov_blocks": [
+    4,
+    4
+   ],
+   "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
+    "first": {
+     "call": "killed",
+     "ret": "killed",
+     "lit": "killed",
+     "fld": "killed",
+     "ind": "n/a",
+     "stk": "n/a",
+     "lanea": "n/a",
+     "varg": "n/a",
+     "fret": "n/a",
+     "fcall": "n/a",
+     "ffuse": "n/a"
+    },
+    "fnan": "n/a",
+    "fnan_sites": [],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "da8cbbf62af2a341251c1298805bc917748da518e5499f43f521f6a067787e11",
+   "gated_body_sha256": "8a32d6824c67e77880bb46f4f14b0e0e4cd0148b0c863b281c783122d204eccc",
+   "guest_names": {
+    "records": [
+     "Unk_8266B958",
+     "Unk_8266B958_2"
+    ],
+    "members": [
+     "unk64",
+     "unkA4",
+     "unkB0",
+     "unkD0",
+     "unkD8",
+     "unkE8"
     ]
    }
   },
@@ -70627,21 +73491,11 @@
    "name": "fn_82681198",
    "fid": 132369,
    "size": 32,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": null,
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [
-     0
-    ],
-    "ncmp": 1,
-    "vmx": false
-   },
-   "src_sha256": "85299ec739b631ea1458918a7306dbfe6b59e5834b91b7f9dfccaee2856cccf1",
+   "src_sha256": "ecac73250fc599ab6081796d3a21cb802a54f9cfc32d5e932ff522eb3ecbd97b",
    "orig_sha256": "8c57a4b270a3aa44cfdb54e212fca6d64f85dea4bf0a366e4d66fe144b722067",
-   "harness": {
+   "lane_mode": "laneB2s",
+   "layout": null,
+   "witness": {
     "name": "fn_82681198#1",
     "ok": 843,
     "fail": 0,
@@ -70666,17 +73520,18 @@
     "nr_nan": 31607,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     1,
-     1
-    ],
-    "cov_sites": [
-     0,
-     0
-    ]
-   },
+   "cov_sites": [
+    0,
+    0
+   ],
+   "cov_blocks": [
+    1,
+    1
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "n/a",
      "ret": "killed",
@@ -70697,7 +73552,15 @@
       "v": "killed",
       "hit_ok": 0
      }
-    ]
+    ],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "3d268733b1a871a348f961efce4b9c4daaf73c9ecd66707ef1167ba04b617314",
+   "gated_body_sha256": "3d268733b1a871a348f961efce4b9c4daaf73c9ecd66707ef1167ba04b617314",
+   "guest_names": {
+    "records": [],
+    "members": []
    }
   },
   "82766970": {
@@ -71678,19 +74541,11 @@
    "name": "fn_8278A088",
    "fid": 134618,
    "size": 36,
-   "lane_mode": "laneB2s_v1_00",
-   "layout": "fallback",
-   "fpmode": {
-    "fused": 0,
-    "demote": false,
-    "fma_in_orig": 0,
-    "nanflip": [],
-    "ncmp": 1,
-    "vmx": false
-   },
-   "src_sha256": "0ac920b0aeb5d510d8be369762de14ace23475f318c8ce15661629d731b0f1e4",
+   "src_sha256": "968cd38a06dc67dd8e0acd54f31f8139e506c6c195c13e445d9e29a573a53930",
    "orig_sha256": "b64225d509b8228830db919344ef74e3730071de7f075cb8807fa85d3104907f",
-   "harness": {
+   "lane_mode": "laneB2s",
+   "layout": "fallback",
+   "witness": {
     "name": "fn_8278A088#0",
     "ok": 872,
     "fail": 0,
@@ -71715,17 +74570,18 @@
     "nr_nan": 19252,
     "first": ""
    },
-   "cov": {
-    "cov_blocks": [
-     1,
-     1
-    ],
-    "cov_sites": [
-     0,
-     0
-    ]
-   },
+   "cov_sites": [
+    0,
+    0
+   ],
+   "cov_blocks": [
+    1,
+    1
+   ],
    "controls": {
+    "verdict": "clean",
+    "pos_ok": true,
+    "pos_why": null,
     "first": {
      "call": "n/a",
      "ret": "killed",
@@ -71746,6 +74602,17 @@
       "v": "killed",
       "hit_ok": 0
      }
+    ],
+    "bad": []
+   },
+   "u64_repair": null,
+   "body_sha256": "128a1d971ad38a99feffe22db4b7777fee4e27c4f76eaff4a5e3556cfeab4cc5",
+   "gated_body_sha256": "77ff8e14b40ec63a2c135339920fa9f7e8be1b2982f1b63d5235f68318cbec09",
+   "guest_names": {
+    "records": [],
+    "members": [
+     "f",
+     "i"
     ]
    }
   },
@@ -76173,30 +79040,18 @@
   "warnings": 0
  },
  "promotion": {
-  "refreshed_from": "capam_overrides_float_v1_04",
-  "production_fallback": "capam_overrides_float_v1_03",
-  "fallback_snapshot": "swapin/snap_v1_02/matched.jsonl",
-  "culprit_tsv": "swapin/xlate/out/resnap3_shadow_mismatch_v1_00.tsv",
-  "reverted_addrs": [
-   "821861E0",
-   "82187C18",
-   "821C0270",
-   "821CB4F8",
-   "821E5068",
-   "822406E8",
-   "8228EB88",
-   "8228EBB0",
-   "8228EBD0",
-   "8228EC58",
-   "8236E860",
-   "823721A8",
-   "82839228",
-   "8283AD18",
-   "82840EF8",
-   "8284DBA8"
+  "job": 172,
+  "restored": [
+   "824CD788"
   ],
-  "removed_addrs": [
-   "8238EB28"
+  "removed": [
+   "82172D60",
+   "8218B358",
+   "8219AB98",
+   "8219ADE0",
+   "821A43A0",
+   "821A58C0",
+   "821A7C18"
   ]
  }
 }

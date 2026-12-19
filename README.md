@@ -22,8 +22,8 @@ Use the same sysroot and LLVM runtimes. The installer defaults to the
 Set `CXX` to a Clang 21 executable name or path to override `clang++-21`.
 
 ```bash
-bash captam_remix/installer/install_v1_11.sh --iso ./owned.iso --verify-only
-bash captam_remix/installer/install_v1_11.sh --iso ./owned.iso \
+bash captam_remix/installer/install_v1_12.sh --iso ./owned.iso --verify-only
+bash captam_remix/installer/install_v1_12.sh --iso ./owned.iso \
   --sdk ./sdk-release-jammy-v1.06 --overrides-dir ./decomp \
   --output ./local-install
 ./local-install/launch.sh
@@ -31,7 +31,7 @@ bash captam_remix/installer/install_v1_11.sh --iso ./owned.iso \
 
 ## Settings
 
-Place the preset selector first when launching.
+Place launcher options before any game options.
 
 ```bash
 ./local-install/launch.sh --preset original
@@ -43,12 +43,45 @@ Place the preset selector first when launching.
 `performance` selects 1x rendering and 4x anisotropic filtering.
 `quality` selects 2x rendering and 16x anisotropic filtering. Both opt-in
 presets enable VSync. The runtime’s 2x Vulkan scaling is experimental.
-The presets leave the guest frame cap and aspect ratio in place. Support
-for 60 fps and widescreen is still pending.
+The presets leave the guest frame cap in place.
 
 The opt-in presets load a versioned TOML from `local-install/presets/`.
 If you use a custom TOML, merge the preset’s `[gpu]` keys into it and
 launch with the `original` preset and your existing `--config_file` flag.
+`--print-command` shows the full command without starting the game.
+
+## Ultrawide (opt-in)
+
+Ultrawide is off unless you ask for it. `--wide 21:9` opens a 2560x1080
+window and widens the camera view (Hor+): the vertical view stays the same
+and more of the scene shows on both sides.
+
+```bash
+./local-install/launch.sh --wide 21:9
+./local-install/launch.sh --preset quality --wide 21:9
+```
+
+What was checked on a 2560x1080 test setup:
+
+- Gameplay cameras widen as expected.
+- The HUD, menus, subtitles and movies stay at 16:9 proportions in the
+  centre of the screen. They are not moved to the screen edges.
+- Menus and the pause screen have not yet been checked in ultrawide.
+- Cinematic bars and full-screen fades may cover only the centred 16:9 area.
+- Expect a lower frame rate than at 16:9 because more of the scene is drawn.
+
+32:9 is not offered in this release, and `--wide 32:9` reports that.
+The installer builds the hooks in by default. They stay inactive unless
+`--wide` is used. Install with `--no-wide-hooks` to leave them out.
+
+## Maintainers / contributors wanted
+
+The native port in this repository is open for an outside developer to take
+over or co-maintain. The matching decompilation continues in the background,
+and its verified functions keep arriving here as new override sets in
+`decomp/`. Progress and the project claim are tracked in [PROGRESS.md](PROGRESS.md) in this repository.
+See [CONTRIBUTING](CONTRIBUTING.md) for how to build, where the decompiled C
+lives, how override rounds land and how to propose taking over.
 
 ## Legal and credits
 

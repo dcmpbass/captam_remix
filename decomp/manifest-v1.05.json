@@ -1,0 +1,94 @@
+{
+  "version": "v1.05",
+  "title": "captam_remix",
+  "layout": "decomp/",
+  "counts": {
+    "integer": 13854,
+    "float": 1089
+  },
+  "total_functions": 14943,
+  "address_overlap": 0,
+  "generated_bodies_compared": 14943,
+  "generated_equivalents": 0,
+  "excluded_after_validation": [
+    "82155390",
+    "821600A8",
+    "82172D60",
+    "8218B358",
+    "8219AB98",
+    "8219ADE0",
+    "821A43A0",
+    "821A58C0",
+    "821A7C18",
+    "821B5C58",
+    "821BED98",
+    "821C5DB8",
+    "821C5E58",
+    "821C6038",
+    "821FFF28",
+    "822083D8",
+    "8220FE50",
+    "8221F358",
+    "82290B70",
+    "822B7BB0",
+    "822F08A0",
+    "82368DA8",
+    "823B43B8",
+    "82827B30",
+    "8284E260",
+    "8286E6B8"
+  ],
+  "validation": "600 s gameplay, exit 0, 29504 presents, 47.6 fps.",
+  "files": [
+    {
+      "file": "LICENSE",
+      "bytes": 168,
+      "sha256": "84ffa02896c22b53cde588ddf41e147fd3992f4d3c21f8c95884160164231cd4"
+    },
+    {
+      "file": "PROVENANCE-v1.05.txt",
+      "bytes": 770,
+      "sha256": "596834049d6a4bc8d1b24b306d4abcf55c75f0724e03c098b72223f7d2f0ceac"
+    },
+    {
+      "file": "capam-float-names-v1.01.json",
+      "bytes": 36124,
+      "sha256": "375d8c338dbec96fad779fcdbfe19987ae3f9285a4c3ca3b7df8edf4ff34b254"
+    },
+    {
+      "file": "capam-integer-names-v1.01.json",
+      "bytes": 457363,
+      "sha256": "9814596856ba9ea4a8f1f05576d7c712f8214fcd1a6ca115cf9c5f345d66bfb9"
+    },
+    {
+      "file": "capam_overrides_float_v1_08.cpp",
+      "bytes": 1707463,
+      "sha256": "948e122003dfd656f21e783e999ff2abe30b4efc92bde88f8b2981dbf7a0bb94"
+    },
+    {
+      "file": "capam_overrides_float_v1_08.json",
+      "bytes": 1574782,
+      "sha256": "88d93e08111cbe7b243ff2c6fe88bbc7843a794df260fc84e6c7bd6710c0a234"
+    },
+    {
+      "file": "capam_overrides_v1_11.cpp",
+      "bytes": 15417392,
+      "sha256": "d36737db497d4edc6eafe8caf1283673864ab66a1fd82ae74b44b372d9a66095"
+    },
+    {
+      "file": "capam_overrides_v1_11.json",
+      "bytes": 14176138,
+      "sha256": "e2c6761d4015153658447b93b2cb2433bcb38520a8a5b3bacd08e45e4988cf80"
+    }
+  ],
+  "cpp_equivalence": [
+    {
+      "source": "capam_overrides_v1_11.cpp",
+      "comment_stripped_sha256": "66dd91b374f381f184da247b6221218cd5513cce3257ac5f80b209b73f6d18cc"
+    },
+    {
+      "source": "capam_overrides_float_v1_08.cpp",
+      "comment_stripped_sha256": "62b59a7200bc6c047630f92652e894419a05ed617b9299814fcee8f9823896a4"
+    }
+  ]
+}

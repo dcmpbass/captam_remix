@@ -7,10 +7,16 @@
       "sha256": "ba1b9b6e594ce638115d5ef2bf99f2dbc3cdf867ccfd80d86b73659a83f9d63a"
     },
     {
-      "bytes": 389,
+      "bytes": 1013,
       "mode": "0644",
       "path": "CHANGELOG.md",
-      "sha256": "b601d95aa1e38816fd93b0f2b620a0b74d72ac8a5ff9ca96da0bb3dc1e2a48b3"
+      "sha256": "f2650e04faf81b1028ccfc5bcccf697c58b71597c506aa3e9f45c317da8012fb"
+    },
+    {
+      "bytes": 3329,
+      "mode": "0644",
+      "path": "CONTRIBUTING.md",
+      "sha256": "9288a10072dfba8e087f54c3d53ec89b9a68012c607b4b730efa49100e8dd074"
     },
     {
       "bytes": 1768,
@@ -25,22 +31,28 @@
       "sha256": "ad037737252cf8028f9075fcc9159ba38297002a11cce1a6e7d5b61c16945fd9"
     },
     {
-      "bytes": 2460,
+      "bytes": 3938,
       "mode": "0644",
       "path": "README.md",
-      "sha256": "0970f8bf8a8165d0e5a21c15878c68c9b958bb67a10e2182e4ed61ecbed4d703"
+      "sha256": "7ac091f23987a734992b7210b9f4e9f2e8802d52b4139390951218bd545e0e81"
     },
     {
       "bytes": 290,
       "mode": "0755",
-      "path": "captam_remix/installer/install_v1_11.sh",
-      "sha256": "62e380a2dd58a234610e857edcea3248b4f43f8547aacbe9431d4acd25ec31e8"
+      "path": "captam_remix/installer/install_v1_12.sh",
+      "sha256": "94d78f7a2290e25d146ac21ca0a7c1e32a5ddda5bf7670917b82f5db25ec99d5"
+    },
+    {
+      "bytes": 599,
+      "mode": "0644",
+      "path": "captam_remix/installer/launch-capabilities-v1.00.txt",
+      "sha256": "8dc2c346da62b4f4381c5146b4fd83b27eadd94e7f3654ad9ceb4f156904750c"
     },
     {
       "bytes": 821,
       "mode": "0644",
-      "path": "captam_remix/installer/override-sha256-v1.02.txt",
-      "sha256": "713009bb319722dd7278ae4d22abbd337840cfbc4c420ef2d42098899fce905d"
+      "path": "captam_remix/installer/override-sha256-v1.03.txt",
+      "sha256": "9bfc37417fe4919c7d84cf30887353f1c3e7b18eba806e5bf8d72ea9b548ec16"
     },
     {
       "bytes": 229,
@@ -61,45 +73,63 @@
       "sha256": "38b2045182faa40f69b4542d0340cb544def44972b5866aa5b29e89418278293"
     },
     {
-      "bytes": 1021,
+      "bytes": 3352,
       "mode": "0644",
-      "path": "captam_remix/source-template-v1.04/recomp/CMakeLists.txt",
-      "sha256": "d2969e1996c756b2d5bbab785f354d0a4b8b5ea002ffb60c6ff279d1e3198cfc"
+      "path": "captam_remix/installer/wide-hooks-v1.00.json",
+      "sha256": "d8f3d1d6aaabc35af56c682f81ac295c746553a6a3526ade137f476531c5325d"
+    },
+    {
+      "bytes": 1194,
+      "mode": "0644",
+      "path": "captam_remix/source-template-v1.06/recomp/CMakeLists.txt",
+      "sha256": "ee63683890c6c58c97c403804ffed02b25580b7b45fdeb7a010d84211c0c3811"
     },
     {
       "bytes": 158572,
       "mode": "0644",
-      "path": "captam_remix/source-template-v1.04/recomp/capam_board_entries.toml",
+      "path": "captam_remix/source-template-v1.06/recomp/capam_board_entries.toml",
       "sha256": "b0345409fa764a6187dc21dcdfaf777756268721384dbf2e1ecdb76d030d73d1"
     },
     {
       "bytes": 3498,
       "mode": "0644",
-      "path": "captam_remix/source-template-v1.04/recomp/capam_config.toml",
+      "path": "captam_remix/source-template-v1.06/recomp/capam_config.toml",
       "sha256": "b3fd2f0f56b0fb6485ca0fcd85998bb4c220c17066b831d2adbd6185568b977c"
     },
     {
       "bytes": 638,
       "mode": "0644",
-      "path": "captam_remix/source-template-v1.04/recomp/capam_manifest.toml",
+      "path": "captam_remix/source-template-v1.06/recomp/capam_manifest.toml",
       "sha256": "192e00fdbb75a837221681666e9cd3651af758d75f5026c7538dd542cc588c80"
     },
     {
-      "bytes": 804,
+      "bytes": 3180,
       "mode": "0644",
-      "path": "captam_remix/source-template-v1.04/recomp/src/main.cpp",
-      "sha256": "90ab7e5c0000b998df136b794a4e9a4981dd9defc71bf560e4be21bed231e97a"
+      "path": "captam_remix/source-template-v1.06/recomp/src/capwide_host_v1_00.cpp",
+      "sha256": "3d5bc1ae6dcdbe5efebd2f3845622233bd7fe7c7d388afa3839bc05a25dc0152"
+    },
+    {
+      "bytes": 1554,
+      "mode": "0644",
+      "path": "captam_remix/source-template-v1.06/recomp/src/capwide_v1_00.h",
+      "sha256": "ceae2f940218163292fa63c283f0561d748992ac7465478e89f07d3b8d7169bc"
+    },
+    {
+      "bytes": 970,
+      "mode": "0644",
+      "path": "captam_remix/source-template-v1.06/recomp/src/main.cpp",
+      "sha256": "7da11a0f596307990bf000f9cca201b7457a6f9a8a4b36c25d1c3000484edfc7"
     },
     {
       "bytes": 5585,
       "mode": "0644",
-      "path": "captam_remix/source-template-v1.04/recomp/src/shutdown_guard.cpp",
+      "path": "captam_remix/source-template-v1.06/recomp/src/shutdown_guard.cpp",
       "sha256": "a2990da94bb57e6235e72c09b6999d8fcd784d09d1af4303b98fdde475633526"
     },
     {
       "bytes": 335,
       "mode": "0644",
-      "path": "captam_remix/source-template-v1.04/recomp/src/shutdown_guard.h",
+      "path": "captam_remix/source-template-v1.06/recomp/src/shutdown_guard.h",
       "sha256": "4651fa07e8bef13ec7446a4ec2fb9a2ab44cfe40445bd60c16bb4449c07d10d2"
     },
     {
@@ -133,6 +163,12 @@
       "sha256": "27f23a5df70a4c87110a6badeb80880a0632656c5c2c7e55a9ad79ee2030145e"
     },
     {
+      "bytes": 7315,
+      "mode": "0755",
+      "path": "common/apply_wide_hooks_v1_00.py",
+      "sha256": "70ca14770f6b3bb47266a59d3289e6bf913ef1c5992f877079fbb5d759b34a1b"
+    },
+    {
       "bytes": 8268,
       "mode": "0755",
       "path": "common/bootstrap_sdk_v1_08.sh",
@@ -151,16 +187,16 @@
       "sha256": "7634ef018112424773cf407b6cb6088f6c0dd5f9eded701cc1752d5164ebcdf6"
     },
     {
-      "bytes": 7663,
+      "bytes": 8578,
       "mode": "0755",
-      "path": "common/install_owned_disc_v1_11.sh",
-      "sha256": "f741680d088cbd94ad2b4ea7f81bb19ea0f3e52dad912028d0370b1f57582e97"
+      "path": "common/install_owned_disc_v1_12.sh",
+      "sha256": "11c81607e1088a945507398ced75f72d0080593a2adbfba57a7c788056a87efb"
     },
     {
-      "bytes": 1239,
+      "bytes": 3574,
       "mode": "0755",
-      "path": "common/launch_v1_01.sh",
-      "sha256": "2662f7a71b46d51a78b93e5e460f99298030601ff7835b5cdda9665a03f633aa"
+      "path": "common/launch_v1_02.sh",
+      "sha256": "9686c5f2a28e990a7805b96bd1c998cc3316c1488899ea9931db90cad76375e6"
     },
     {
       "bytes": 26430,
@@ -195,56 +231,56 @@
     {
       "bytes": 770,
       "mode": "0644",
-      "path": "decomp/PROVENANCE-v1.04.txt",
-      "sha256": "09562f4aba5fdc825933c6416ad560099e2552b5101f8b56cda49890dcfdfbcc"
+      "path": "decomp/PROVENANCE-v1.05.txt",
+      "sha256": "596834049d6a4bc8d1b24b306d4abcf55c75f0724e03c098b72223f7d2f0ceac"
     },
     {
-      "bytes": 35068,
+      "bytes": 36124,
       "mode": "0644",
-      "path": "decomp/capam-float-names-v1.00.json",
-      "sha256": "c10e424779f4e05aa9006932d7d1d5e1964709204cd3ee872e0bb9aaa7ccb6cb"
+      "path": "decomp/capam-float-names-v1.01.json",
+      "sha256": "375d8c338dbec96fad779fcdbfe19987ae3f9285a4c3ca3b7df8edf4ff34b254"
     },
     {
-      "bytes": 451918,
+      "bytes": 457363,
       "mode": "0644",
-      "path": "decomp/capam-integer-names-v1.00.json",
-      "sha256": "a72f22569d2c87fd88848fe06637a55d69c6176d00ddafe0800ea1c1bcb31f5d"
+      "path": "decomp/capam-integer-names-v1.01.json",
+      "sha256": "9814596856ba9ea4a8f1f05576d7c712f8214fcd1a6ca115cf9c5f345d66bfb9"
     },
     {
-      "bytes": 1602314,
+      "bytes": 1707463,
       "mode": "0644",
-      "path": "decomp/capam_overrides_float_v1_05.cpp",
-      "sha256": "83806517b2160290a6530388c4d04e6cb5009412fd4ca57ea677aaa7d58f5aa7"
+      "path": "decomp/capam_overrides_float_v1_08.cpp",
+      "sha256": "948e122003dfd656f21e783e999ff2abe30b4efc92bde88f8b2981dbf7a0bb94"
     },
     {
-      "bytes": 1515089,
+      "bytes": 1574782,
       "mode": "0644",
-      "path": "decomp/capam_overrides_float_v1_05.json",
-      "sha256": "bf8abbf2aab08ce4405ec9c185103c2966b07c1ce42145add389b9a361ed126f"
+      "path": "decomp/capam_overrides_float_v1_08.json",
+      "sha256": "88d93e08111cbe7b243ff2c6fe88bbc7843a794df260fc84e6c7bd6710c0a234"
     },
     {
-      "bytes": 14837078,
+      "bytes": 15417392,
       "mode": "0644",
-      "path": "decomp/capam_overrides_v1_08.cpp",
-      "sha256": "d8178ddfe6cd65b94f079ecd6ab222355f853e3d8e329eaaa322a8a197b75c95"
+      "path": "decomp/capam_overrides_v1_11.cpp",
+      "sha256": "d36737db497d4edc6eafe8caf1283673864ab66a1fd82ae74b44b372d9a66095"
     },
     {
-      "bytes": 13896312,
+      "bytes": 14176138,
       "mode": "0644",
-      "path": "decomp/capam_overrides_v1_08.json",
-      "sha256": "29da24504024462d72bb2f791ff7f387e36c3b136e6303d8e491e2b04dbdf696"
+      "path": "decomp/capam_overrides_v1_11.json",
+      "sha256": "e2c6761d4015153658447b93b2cb2433bcb38520a8a5b3bacd08e45e4988cf80"
     },
     {
-      "bytes": 2074,
+      "bytes": 2436,
       "mode": "0644",
-      "path": "decomp/manifest-v1.04.json",
-      "sha256": "6290bac61fd11f9021d969dfef25260c22249c066cef34e0338bb93bb0fc6910"
+      "path": "decomp/manifest-v1.05.json",
+      "sha256": "d9cb38321969d9aea3b64cfc946a644471ad437440bb976f131a1633da8ccb70"
     },
     {
       "bytes": 821,
       "mode": "0644",
-      "path": "decomp/override-sha256-v1.04.txt",
-      "sha256": "713009bb319722dd7278ae4d22abbd337840cfbc4c420ef2d42098899fce905d"
+      "path": "decomp/override-sha256-v1.05.txt",
+      "sha256": "9bfc37417fe4919c7d84cf30887353f1c3e7b18eba806e5bf8d72ea9b548ec16"
     }
   ],
   "rewrites": [],
@@ -253,10 +289,10 @@
     "exact_line_allows": [],
     "exception_lines": 0,
     "status": "clean",
-    "text_files": 41
+    "text_files": 47
   },
-  "source_commit_time": 1796428804,
-  "source_head": "e48462b2524067206e4446cab4350c419aff29a8",
-  "toml_sha256": "726f75c4e4ba83a77d6704726145c690fcf7467bf3351853c3cb5c2531828aa1",
+  "source_commit_time": 1796428805,
+  "source_head": "3e86e3488fb55f63c93b95d9780954cc96846c13",
+  "toml_sha256": "9541e4eb27f6bebecc1d73ebb76c5fff28bf5abead92bd46fb994945e6a2b315",
   "tool_version": "v1.06"
 }

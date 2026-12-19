@@ -1,0 +1,6 @@
+# v1.00 — captam_remix launcher capabilities, read by launch.sh v1.02. Lines starting with # are comments.
+# Format: wide RATIO STATUS [VARIABLE=VALUE WIDTHxHEIGHT [--setting=value ...]]. Only "enabled" entries launch.
+# 21:9 reproduces the tested settings: CAPAM_WIDE=2, a 2560x1080 window and a 1280x720 guest video mode
+# presented stretched without letterboxing. 32:9 is not offered in this release (see the README).
+wide 21:9 enabled CAPAM_WIDE=2 2560x1080 --ui.video_mode_width=1280 --ui.video_mode_height=720 --ui.aspect_ratio=stretch --gpu.xenos.present_letterbox=false
+wide 32:9 disabled
