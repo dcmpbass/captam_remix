@@ -1,0 +1,15 @@
+# v1.02 — captam_remix launcher capabilities, read by launch.sh v1.03. Lines starting with # are comments.
+# setting --name=value ...                         always passed to the game; the same option after launch.sh wins
+# fps RATE STATUS [--name=value ...]               passed only with launch.sh --fps RATE
+# wide RATIO STATUS [VARIABLE=VALUE WIDTHxHEIGHT [--name=value ...]]   only with launch.sh --wide RATIO
+# The menus need this setting. Without it they show a magenta background and some letters are missing.
+setting --gpu.xenos.allow_invalid_fetch_constants=true
+# Hide the mouse pointer after two seconds without movement. A movement or a click brings it back.
+setting --ui.cursor_timeout=2
+# 60 is what the game does by itself; the option only clears a limit set in your own config file.
+fps 60 enabled --gpu.frame_limit=0
+# 30 shows at most 30 pictures per second. The game keeps running at up to 60 behind the picture.
+fps 30 enabled --gpu.frame_limit=30
+# 21:9 is unchanged from v0.4.0. 32:9 is not offered (see the README).
+wide 21:9 enabled CAPAM_WIDE=2 2560x1080 --ui.video_mode_width=1280 --ui.video_mode_height=720 --ui.aspect_ratio=stretch --gpu.xenos.present_letterbox=false
+wide 32:9 disabled

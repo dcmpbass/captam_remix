@@ -7,9 +7,9 @@ it over or co-maintain it.
 
 ## Build from source
 
-Follow the README: build the v1.06 ReXGlue SDK with the
-[Jammy recipe](common/BUILD-JAMMY-v1.05.md), then run
-`bash captam_remix/installer/install_v1_12.sh --iso ./owned.iso --sdk SDK --overrides-dir ./decomp --output NEW_DIR`.
+Follow the README: build the v1.07 ReXGlue SDK with the
+[Jammy recipe](common/BUILD-JAMMY-v1.08.md), then run
+`bash captam_remix/installer/install_v1_18.sh --iso ./owned.iso --sdk SDK --overrides-dir ./decomp --output NEW_DIR`.
 The installer verifies the disc, generates the title code locally, builds it
 with Clang 21 and LLD 20.1.8, and writes a launcher. Without
 `--overrides-dir` it builds the translated code only. Keep generated code,
@@ -27,10 +27,15 @@ game files and built executables out of commits and issues.
   a name is proven. `manifest-*.json`, `override-sha256-*.txt` and
   `PROVENANCE-*.txt` record counts, validation and hashes.
   `decomp/LICENSE` applies to everything in `decomp/`.
-- `captam_remix/source-template-v1.06/recomp/` is the host source (entry point, CMake project and title
+- `captam_remix/source-template-v1.07/recomp/` is the host source (entry point, CMake project and title
   configuration). `common/` and `captam_remix/installer/` hold the installer,
   launcher and checks. These are MIT licensed.
-- The optional ultrawide hook sources are in `captam_remix/source-template-v1.06/recomp/``src/`. The installer applies them to the
+- `captam_remix/installer/launch-capabilities-v1.02.txt` lists the settings the
+  launcher always passes, the frame rate choices and the ultrawide modes.
+- `captam_remix/source-template-v1.07/recomp/src/xctd_order_v1_01.cpp` is a small hook that fixes the
+  order in which the original game marks a file read as finished. The code
+  generator finds it by itself.
+- The optional ultrawide hook sources are in `captam_remix/source-template-v1.07/recomp/src/`. The installer applies them to the
   generated code with `common/apply_wide_hooks_v1_00.py` and `captam_remix/installer/wide-hooks-v1.00.json`.
   Each hooked function is pinned by SHA-256 before and after the edit.
 
